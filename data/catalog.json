@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T07:23:41.970Z",
+  "generatedAt": "2026-12-18T14:19:16.449Z",
   "sources": [
     {
       "id": 1,
       "url": "https://thefreebieguy.com/feed/",
       "name": "The Freebie Guy · flux public",
       "status": "Accessible · 30 éléments",
-      "checked": "2026-12-18T07:23:38.361Z",
+      "checked": "2026-12-18T14:19:13.315Z",
       "enabled": 1,
       "scope": "International"
     },
@@ -15,7 +15,7 @@
       "url": "https://www.heyitsfree.net/feed/",
       "name": "Hey, It’s Free · flux public",
       "status": "Inaccessible : Analyse interdite par robots.txt",
-      "checked": "2026-12-18T07:23:38.041Z",
+      "checked": "2026-12-18T14:19:12.689Z",
       "enabled": 1,
       "scope": "International"
     },
@@ -24,7 +24,7 @@
       "url": "https://gg.deals/news/freebies/feed/",
       "name": "GG.deals · jeux gratuits",
       "status": "Accessible · 24 éléments",
-      "checked": "2026-12-18T07:23:38.811Z",
+      "checked": "2026-12-18T14:19:13.894Z",
       "enabled": 1,
       "scope": "International"
     },
@@ -33,7 +33,7 @@
       "url": "https://news.google.com/rss/search?q=free+samples+no+purchase&hl=en-CA&gl=CA&ceid=CA:en",
       "name": "Google Actualités · échantillons",
       "status": "Inaccessible : Analyse interdite par robots.txt",
-      "checked": "2026-12-18T07:23:38.090Z",
+      "checked": "2026-12-18T14:19:12.832Z",
       "enabled": 1,
       "scope": "International"
     },
@@ -42,7 +42,7 @@
       "url": "https://news.google.com/rss/search?q=offre+gratuite+sans+achat&hl=fr-CA&gl=CA&ceid=CA:fr",
       "name": "Google Actualités · offres gratuites",
       "status": "Inaccessible : Analyse interdite par robots.txt",
-      "checked": "2026-12-18T07:23:38.098Z",
+      "checked": "2026-12-18T14:19:13.324Z",
       "enabled": 1,
       "scope": "International"
     },
@@ -51,7 +51,7 @@
       "url": "https://www.canadianfreestuff.com/feed/",
       "name": "Canadian Free Stuff · Canada",
       "status": "Accessible · 20 éléments",
-      "checked": "2026-12-18T07:23:38.245Z",
+      "checked": "2026-12-18T14:19:13.861Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -60,7 +60,7 @@
       "url": "https://www.savealoonie.com/feed/",
       "name": "SaveaLoonie · Canada",
       "status": "Accessible · 30 éléments",
-      "checked": "2026-12-18T07:23:39.119Z",
+      "checked": "2026-12-18T14:19:14.084Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -69,7 +69,7 @@
       "url": "https://smartcanucks.ca/feed/",
       "name": "SmartCanucks · Canada",
       "status": "Accessible · 20 éléments",
-      "checked": "2026-12-18T07:23:38.651Z",
+      "checked": "2026-12-18T14:19:14.129Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -78,7 +78,7 @@
       "url": "https://www.canadiansavers.ca/feed/",
       "name": "Canadian Savers · Canada",
       "status": "Inaccessible : Analyse interdite par robots.txt",
-      "checked": "2026-12-18T07:23:38.737Z",
+      "checked": "2026-12-18T14:19:13.993Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -87,7 +87,7 @@
       "url": "https://freebiescanada.ca/feed/",
       "name": "Freebies Canada · Canada",
       "status": "Accessible · 10 éléments",
-      "checked": "2026-12-18T07:23:39.226Z",
+      "checked": "2026-12-18T14:19:15.163Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -96,7 +96,7 @@
       "url": "https://www.simplyfrugal.ca/feed/",
       "name": "Simply Frugal · Canada",
       "status": "Accessible · 30 éléments",
-      "checked": "2026-12-18T07:23:39.940Z",
+      "checked": "2026-12-18T14:19:14.506Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -105,7 +105,7 @@
       "url": "https://canadafreebies.ca/feed/",
       "name": "Canada Freebies · Canada",
       "status": "Accessible · 10 éléments",
-      "checked": "2026-12-18T07:23:40.855Z",
+      "checked": "2026-12-18T14:19:16.419Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -114,7 +114,7 @@
       "url": "https://tonsite.ca/feed/",
       "name": "Tonsite · Québec",
       "status": "Accessible · 2 éléments",
-      "checked": "2026-12-18T07:23:39.472Z",
+      "checked": "2026-12-18T14:19:15.042Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -123,7 +123,7 @@
       "url": "https://www.echantillonsquebec.com/feed/",
       "name": "Échantillons Québec · Québec",
       "status": "Accessible · 10 éléments",
-      "checked": "2026-12-18T07:23:40.835Z",
+      "checked": "2026-12-18T14:19:15.864Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -132,12 +132,192 @@
       "url": "https://www.quebec-gratuit.com/feed/",
       "name": "Québec Gratuit · Québec",
       "status": "Accessible · 10 éléments",
-      "checked": "2026-12-18T07:23:41.510Z",
+      "checked": "2026-12-18T14:19:16.271Z",
       "enabled": 1,
       "scope": "Canada"
     }
   ],
   "offers": [
+    {
+      "title": "FREE Breathedge Steam keys are up for grabs at Fanatical!",
+      "description": "Survive the horrors of outer space without spending a dime!",
+      "site": "gg.deals",
+      "category": "Jeu ou service gratuit",
+      "reward": "Inconnue",
+      "code": "",
+      "codeStatus": "À vérifier",
+      "codeConditions": "Inconnues",
+      "steps": "Consulter la source et vérifier les conditions.",
+      "country": "Inconnu",
+      "region": "Inconnue",
+      "restrictions": "Inconnues",
+      "fees": "Inconnus",
+      "expiry": "",
+      "officialUrl": "",
+      "withdrawal": "Inconnue",
+      "card": "Inconnue",
+      "account": "Inconnu",
+      "checks": {
+        "deposit": false,
+        "purchase": false,
+        "fees": false,
+        "subscription": false,
+        "deferred": false
+      },
+      "verification": "",
+      "status": "À vérifier",
+      "favorite": false,
+      "used": false,
+      "viewed": "",
+      "sourceType": "Analyse automatique",
+      "lastChecked": "2026-12-18T14:19:13.863Z",
+      "source": "GG.deals · jeux gratuits",
+      "sources": [
+        "GG.deals · jeux gratuits"
+      ],
+      "published": "Fri, 18 Dec 2026 13:12:00 +0000",
+      "observedText": "Survive the horrors of outer space without spending a dime!",
+      "id": 160467507589607,
+      "url": "https://gg.deals/freebie/free-breathedge-steam-keys-are-up-for-grabs-at-fanatical/",
+      "created": "2026-12-18T14:19:13.863Z",
+      "updated": "2026-12-18T14:19:13.863Z",
+      "sourceRegion": "Inconnue"
+    },
+    {
+      "title": "Quiznos Canada – Get $5.00 off your first order + FREE Sub when you refer a Friend!",
+      "description": "Quiznos Canada is a fabulous Sandwich chain of restaurants in many towns and city centres. They make a great toasted sandwich, including different melts and have a flavour of all their own. For the most part, Quiznos Coupons can be found on the mobile app or by doing some searching online for Quiznos coupon codes. Quiznos Canada – Get $5.00 off your first order + FREE Sub when you refer a Friend!",
+      "site": "www.canadianfreestuff.com",
+      "category": "Code promotionnel",
+      "reward": "Inconnue",
+      "code": "",
+      "codeStatus": "À vérifier",
+      "codeConditions": "Inconnues",
+      "steps": "Consulter la source et vérifier les conditions.",
+      "country": "Inconnu",
+      "region": "Inconnue",
+      "restrictions": "Inconnues",
+      "fees": "Inconnus",
+      "expiry": "",
+      "officialUrl": "",
+      "withdrawal": "Inconnue",
+      "card": "Inconnue",
+      "account": "Inconnu",
+      "checks": {
+        "deposit": false,
+        "purchase": false,
+        "fees": false,
+        "subscription": false,
+        "deferred": false
+      },
+      "verification": "",
+      "status": "À vérifier",
+      "favorite": false,
+      "used": false,
+      "viewed": "",
+      "sourceType": "Analyse automatique",
+      "lastChecked": "2026-12-18T14:19:13.559Z",
+      "source": "Canadian Free Stuff · Canada",
+      "sources": [
+        "Canadian Free Stuff · Canada"
+      ],
+      "published": "Fri, 18 Dec 2026 14:00:55 +0000",
+      "observedText": "Quiznos Canada is a fabulous Sandwich chain of restaurants in many towns and city centres. They make a great toasted sandwich, including different melts and have a flavour of all their own. For the most part, Quiznos Coupons can be found on the mobile app or by doing some searching online for Quiznos coupon codes. Quiznos Canada – Get $5.00 off your first order + FREE Sub when you refer a Friend!",
+      "id": 67486890625397,
+      "url": "https://www.canadianfreestuff.com/quiznos-canada-rewards-promotions/",
+      "created": "2026-12-18T14:19:13.559Z",
+      "updated": "2026-12-18T14:19:13.559Z",
+      "sourceRegion": "Canada"
+    },
+    {
+      "title": "Krystal Deals | Score Free Chili Cheese Fries w/ Sackful Purchase",
+      "description": "Do you have a Krystal location around? If so, Krystalmas runs from Dec. 1–31, offering Club Krystal members a new deal every day alongside a Coca-Cola theme park sweepstakes. 🍔 Key Deals & Offers Daily Krystalmas Deals (Dec. 1–31): Exclusive to Club Krystal app members. Includes $4 Merry Mornings (breakfast biscuit, small tots, small coffee) and Jingle Bucks Thursdays ($1 Original Krystals, limit 5). Weekend Holiday Haul (Nov. Continue reading Krystal Deals | Score Free Chili Cheese Fries w/ Sackful Purchase at The Freebie Guy®.",
+      "site": "thefreebieguy.com",
+      "category": "Concours",
+      "reward": "Inconnue",
+      "code": "",
+      "codeStatus": "À vérifier",
+      "codeConditions": "Inconnues",
+      "steps": "Consulter la source et vérifier les conditions.",
+      "country": "Inconnu",
+      "region": "Inconnue",
+      "restrictions": "Achat mentionné : condition à vérifier",
+      "fees": "Inconnus",
+      "expiry": "",
+      "officialUrl": "",
+      "withdrawal": "Inconnue",
+      "card": "Inconnue",
+      "account": "Inconnu",
+      "checks": {
+        "deposit": false,
+        "purchase": false,
+        "fees": false,
+        "subscription": false,
+        "deferred": false
+      },
+      "verification": "",
+      "status": "Concours",
+      "favorite": false,
+      "used": false,
+      "viewed": "",
+      "sourceType": "Analyse automatique",
+      "lastChecked": "2026-12-18T14:19:13.176Z",
+      "source": "The Freebie Guy · flux public",
+      "sources": [
+        "The Freebie Guy · flux public"
+      ],
+      "published": "Fri, 18 Dec 2026 12:00:29 +0000",
+      "observedText": "Do you have a Krystal location around? If so, Krystalmas runs from Dec. 1–31, offering Club Krystal members a new deal every day alongside a Coca-Cola theme park sweepstakes. 🍔 Key Deals & Offers Daily Krystalmas Deals (Dec. 1–31): Exclusive to Club Krystal app members. Includes $4 Merry Mornings (breakfast biscuit, small tots, small coffee) and Jingle Bucks Thursdays ($1 Original Krystals, limit 5). Weekend Holiday Haul (Nov. Continue reading Krystal Deals | Score Free Chili Cheese Fries w/ Sackful Purchase at The Freebie Guy®.",
+      "id": 36705031835991,
+      "url": "https://thefreebieguy.com/krystal-deals/",
+      "created": "2026-12-18T14:19:13.176Z",
+      "updated": "2026-12-18T14:19:13.176Z",
+      "sourceRegion": "Inconnue"
+    },
+    {
+      "title": "Krispy Kreme Deals | Wear a Holiday Sweater, Get a Free Donut on 12/18",
+      "description": "Krispy Kreme Deals, Rewards, and Latest Specials Looking for the latest Krispy Kreme deals and specials? We’re sharing the newest coupons, limited-time offers, rewards perks, and seasonal menu items so you can save money the next time you visit Krispy Kreme. Guests who visit a participating U.S. shop and wear a holiday sweater on National Ugly Sweater Day, Friday, Dec. 18, can receive one FREE Original Glazed doughnut or Classic Assorted Ring Doughnut – no purchase necessary. Continue reading Krispy Kreme Deals | Wear a Holiday Sweater, Get a Free Donut on 12/18 at The Freebie Guy®.",
+      "site": "thefreebieguy.com",
+      "category": "Code promotionnel",
+      "reward": "Inconnue",
+      "code": "",
+      "codeStatus": "À vérifier",
+      "codeConditions": "Inconnues",
+      "steps": "Consulter la source et vérifier les conditions.",
+      "country": "Inconnu",
+      "region": "Inconnue",
+      "restrictions": "Achat mentionné : condition à vérifier ; Disponibilité limitée possible",
+      "fees": "Inconnus",
+      "expiry": "",
+      "officialUrl": "",
+      "withdrawal": "Inconnue",
+      "card": "Inconnue",
+      "account": "Inconnu",
+      "checks": {
+        "deposit": false,
+        "purchase": false,
+        "fees": false,
+        "subscription": false,
+        "deferred": false
+      },
+      "verification": "",
+      "status": "À vérifier",
+      "favorite": false,
+      "used": false,
+      "viewed": "",
+      "sourceType": "Analyse automatique",
+      "lastChecked": "2026-12-18T14:19:13.061Z",
+      "source": "The Freebie Guy · flux public",
+      "sources": [
+        "The Freebie Guy · flux public"
+      ],
+      "published": "Fri, 18 Dec 2026 12:31:56 +0000",
+      "observedText": "Krispy Kreme Deals, Rewards, and Latest Specials Looking for the latest Krispy Kreme deals and specials? We’re sharing the newest coupons, limited-time offers, rewards perks, and seasonal menu items so you can save money the next time you visit Krispy Kreme. Guests who visit a participating U.S. shop and wear a holiday sweater on National Ugly Sweater Day, Friday, Dec. 18, can receive one FREE Original Glazed doughnut or Classic Assorted Ring Doughnut – no purchase necessary. Continue reading Krispy Kreme Deals | Wear a Holiday Sweater, Get a Free Donut on 12/18 at The Freebie Guy®.",
+      "id": 252196783726410,
+      "url": "https://thefreebieguy.com/krispy-kreme-coupons-freebies/",
+      "created": "2026-12-18T14:19:13.061Z",
+      "updated": "2026-12-18T14:19:13.061Z",
+      "sourceRegion": "Inconnue"
+    },
     {
       "title": "The Home Depot Canada FREE Workshops For Kids, Register Now",
       "description": "The Home Depot Canada has FREE Workshops For Kids. Join us on the Second Saturday of Every Month. Build a Claw Machine Bank Saturday, January 9, 2027 Registration Opens: Monday, December 14, 2026, at 10:30 a.m. Local Time If you are looking for a fun activity to do with the family, we’ve got a great ...Read More The post The Home Depot Canada FREE Workshops For Kids, Register Now appeared first on Canadian Freebies, Coupons, Deals, Bargains, Flyers, Contests Canada .",
@@ -170,7 +350,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.632Z",
+      "lastChecked": "2026-12-18T14:19:14.102Z",
       "source": "SmartCanucks · Canada",
       "sources": [
         "SmartCanucks · Canada"
@@ -180,7 +360,7 @@
       "id": 181132497193062,
       "url": "https://smartcanucks.ca/the-home-depot-canada-free-workshops-for-kids-register-now-4/",
       "created": "2026-12-18T07:23:38.632Z",
-      "updated": "2026-12-18T07:23:38.632Z",
+      "updated": "2026-12-18T14:19:14.102Z",
       "sourceRegion": "Canada"
     },
     {
@@ -215,7 +395,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.794Z",
+      "lastChecked": "2026-12-18T14:19:13.871Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -225,7 +405,7 @@
       "id": 211905961464963,
       "url": "https://gg.deals/freebie/free-stranger-than-heaven-prologue-demo-is-out-now-on-ps5-xbox-series/",
       "created": "2026-12-17T22:35:55.044Z",
-      "updated": "2026-12-18T07:23:38.794Z",
+      "updated": "2026-12-18T14:19:13.871Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -260,7 +440,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.792Z",
+      "lastChecked": "2026-12-18T14:19:13.870Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -270,11 +450,11 @@
       "id": 154452276843576,
       "url": "https://gg.deals/freebie/epics-latest-mobile-freebie-is-a-dark-fairy-tale-set-in-a-spooky-hospital/",
       "created": "2026-12-17T22:35:55.043Z",
-      "updated": "2026-12-18T07:23:38.792Z",
+      "updated": "2026-12-18T14:19:13.870Z",
       "sourceRegion": "Inconnue"
     },
     {
-      "title": "Epic's second mystery freebie is an indie gem with over 21K positive Steam reviews",
+      "title": "Ending soon: Epic's second mystery freebie has over 21K positive Steam reviews (updated)",
       "description": "You'd better be fast, as this game is up for grabs only until December 18!",
       "site": "gg.deals",
       "category": "Jeu ou service gratuit",
@@ -305,17 +485,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.793Z",
+      "lastChecked": "2026-12-18T14:19:13.865Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
       ],
-      "published": "Thu, 17 Dec 2026 16:00:00 +0000",
+      "published": "Fri, 18 Dec 2026 09:07:00 +0000",
       "observedText": "You'd better be fast, as this game is up for grabs only until December 18!",
       "id": 97372470464513,
       "url": "https://gg.deals/freebie/epics-second-mystery-freebie-2026/",
       "created": "2026-12-17T22:35:55.043Z",
-      "updated": "2026-12-18T07:23:38.793Z",
+      "updated": "2026-12-18T14:19:13.865Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -350,7 +530,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.791Z",
+      "lastChecked": "2026-12-18T14:19:13.869Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -360,7 +540,7 @@
       "id": 55783429672833,
       "url": "https://gg.deals/freebie/get-some-free-steam-winter-sale-stickers-just-for-viewing-your-discovery-queue/",
       "created": "2026-12-17T22:35:55.042Z",
-      "updated": "2026-12-18T07:23:38.791Z",
+      "updated": "2026-12-18T14:19:13.869Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -395,7 +575,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.785Z",
+      "lastChecked": "2026-12-18T14:19:13.866Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -405,7 +585,7 @@
       "id": 48307062891903,
       "url": "https://gg.deals/freebie/train-sim-players-can-claim-two-dlcs-for-free-on-steam-for-a-limited-time/",
       "created": "2026-12-17T22:35:55.041Z",
-      "updated": "2026-12-18T07:23:38.785Z",
+      "updated": "2026-12-18T14:19:13.866Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -530,7 +710,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.640Z",
+      "lastChecked": "2026-12-18T14:19:14.118Z",
       "source": "SmartCanucks · Canada",
       "sources": [
         "SmartCanucks · Canada"
@@ -540,7 +720,7 @@
       "id": 196762259579231,
       "url": "https://smartcanucks.ca/amazon-canada-deals-save-42-on-etoolab-propane-torch-weed-burner-with-14ft-safety-hose-using-promo-code-2/",
       "created": "2026-12-17T18:43:31.121Z",
-      "updated": "2026-12-18T07:23:38.640Z",
+      "updated": "2026-12-18T14:19:14.118Z",
       "sourceRegion": "Canada"
     },
     {
@@ -575,7 +755,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.639Z",
+      "lastChecked": "2026-12-18T14:19:14.117Z",
       "source": "SmartCanucks · Canada",
       "sources": [
         "SmartCanucks · Canada"
@@ -585,7 +765,7 @@
       "id": 121787002237239,
       "url": "https://smartcanucks.ca/krispy-kreme-doughnut-canada-wear-a-holiday-sweater-for-a-free-classic-ring-donut-december-18th/",
       "created": "2026-12-17T18:43:31.120Z",
-      "updated": "2026-12-18T07:23:38.639Z",
+      "updated": "2026-12-18T14:19:14.117Z",
       "sourceRegion": "Canada"
     },
     {
@@ -620,7 +800,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.638Z",
+      "lastChecked": "2026-12-18T14:19:14.115Z",
       "source": "SmartCanucks · Canada",
       "sources": [
         "SmartCanucks · Canada"
@@ -630,7 +810,7 @@
       "id": 277090658039172,
       "url": "https://smartcanucks.ca/amazon-canada-deals-save-44-on-rockdove-mens-memory-foam-house-shoes-closed-back-slippers-terry-lining-using-promo-code-more-offers/",
       "created": "2026-12-17T18:43:31.119Z",
-      "updated": "2026-12-18T07:23:38.638Z",
+      "updated": "2026-12-18T14:19:14.115Z",
       "sourceRegion": "Canada"
     },
     {
@@ -665,7 +845,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.233Z",
+      "lastChecked": "2026-12-18T14:19:13.854Z",
       "source": "Canadian Free Stuff · Canada",
       "sources": [
         "Canadian Free Stuff · Canada"
@@ -675,7 +855,7 @@
       "id": 17359098803853,
       "url": "https://www.canadianfreestuff.com/new-york-fries-canada-contest/",
       "created": "2026-12-17T00:33:56.473Z",
-      "updated": "2026-12-18T07:23:38.233Z",
+      "updated": "2026-12-18T14:19:13.854Z",
       "sourceRegion": "Canada"
     },
     {
@@ -710,7 +890,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.228Z",
+      "lastChecked": "2026-12-18T14:19:13.848Z",
       "source": "Canadian Free Stuff · Canada",
       "sources": [
         "Canadian Free Stuff · Canada"
@@ -720,7 +900,7 @@
       "id": 150432698336902,
       "url": "https://www.canadianfreestuff.com/koa-canada-contest/",
       "created": "2026-12-17T00:33:56.470Z",
-      "updated": "2026-12-18T07:23:38.229Z",
+      "updated": "2026-12-18T14:19:13.848Z",
       "sourceRegion": "Canada"
     },
     {
@@ -755,7 +935,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.226Z",
+      "lastChecked": "2026-12-18T14:19:13.846Z",
       "source": "Canadian Free Stuff · Canada",
       "sources": [
         "Canadian Free Stuff · Canada"
@@ -765,7 +945,7 @@
       "id": 29839618650108,
       "url": "https://www.canadianfreestuff.com/suzy-shier-canada-contest/",
       "created": "2026-12-17T00:33:56.468Z",
-      "updated": "2026-12-18T07:23:38.226Z",
+      "updated": "2026-12-18T14:19:13.846Z",
       "sourceRegion": "Canada"
     },
     {
@@ -980,7 +1160,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.800Z",
+      "lastChecked": "2026-12-18T14:19:13.879Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -990,7 +1170,7 @@
       "id": 3764162749168,
       "url": "https://gg.deals/freebie/sbox-is-now-free-to-play/",
       "created": "2026-12-16T18:26:08.994Z",
-      "updated": "2026-12-18T07:23:38.800Z",
+      "updated": "2026-12-18T14:19:13.879Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1025,7 +1205,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.799Z",
+      "lastChecked": "2026-12-18T14:19:13.878Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1035,7 +1215,7 @@
       "id": 185859506917001,
       "url": "https://gg.deals/freebie/another-epic-freebie-has-arrived-ahead-of-schedule/",
       "created": "2026-12-16T18:26:08.993Z",
-      "updated": "2026-12-18T07:23:38.799Z",
+      "updated": "2026-12-18T14:19:13.878Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1070,7 +1250,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.797Z",
+      "lastChecked": "2026-12-18T14:19:13.875Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1080,7 +1260,7 @@
       "id": 24862202129995,
       "url": "https://gg.deals/freebie/slowly-sliding-ducks-free-steam-key-drop-from-lenovo/",
       "created": "2026-12-16T18:26:08.992Z",
-      "updated": "2026-12-18T07:23:38.797Z",
+      "updated": "2026-12-18T14:19:13.875Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1295,7 +1475,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.803Z",
+      "lastChecked": "2026-12-18T14:19:13.884Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1305,7 +1485,7 @@
       "id": 228245637794192,
       "url": "https://gg.deals/freebie/escape-from-a-magical-prison-in-will-glow-the-wisp-free-on-itchio-for-a-limited-time/",
       "created": "2026-12-16T07:42:40.323Z",
-      "updated": "2026-12-18T07:23:38.803Z",
+      "updated": "2026-12-18T14:19:13.884Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1340,7 +1520,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.802Z",
+      "lastChecked": "2026-12-18T14:19:13.881Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1350,7 +1530,7 @@
       "id": 88701707685189,
       "url": "https://gg.deals/freebie/claim-dig-for-your-lives-free-on-steam-before-it-leaves-early-access-and-becomes-a-paid-for-title/",
       "created": "2026-12-16T07:42:40.322Z",
-      "updated": "2026-12-18T07:23:38.802Z",
+      "updated": "2026-12-18T14:19:13.881Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1385,7 +1565,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.802Z",
+      "lastChecked": "2026-12-18T14:19:13.883Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1395,7 +1575,7 @@
       "id": 44505204792382,
       "url": "https://gg.deals/freebie/guns-of-eschatons-free-demo-returns-to-steam-offering-a-taste-of-wild-west-soulslike-fps-action/",
       "created": "2026-12-16T07:42:40.322Z",
-      "updated": "2026-12-18T07:23:38.802Z",
+      "updated": "2026-12-18T14:19:13.883Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1565,17 +1745,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-16T07:42:40.064Z",
+      "lastChecked": "2026-12-18T14:19:13.052Z",
       "source": "The Freebie Guy · flux public",
       "sources": [
         "The Freebie Guy · flux public"
       ],
-      "published": "Tue, 15 Dec 2026 21:25:13 +0000",
+      "published": "Fri, 18 Dec 2026 12:36:13 +0000",
       "observedText": "Do you own an Ugly Christmas Sweater? 🎄 If you do, it’s time to whip it out and wear it proud! Many restaurants are celebrating National Ugly Sweater Day with freebies and deals on December 18th, 2026. It’s all about embracing the holiday spirit and scoring some awesome deals while wearing those tacky and humorous sweaters. 🎄❤️ Here are some restaurants celebrating this special day. Let us know if we missed any! Continue reading National Ugly Sweater Day 2026 | Get Freebies & Deals at Krispy Kreme, Dunkin’ and More on Dec. 19th! at The Freebie Guy®.",
       "id": 117690480443377,
       "url": "https://thefreebieguy.com/national-ugly-sweater-day-freebies-deals/",
       "created": "2026-12-16T07:42:40.064Z",
-      "updated": "2026-12-16T07:42:40.064Z",
+      "updated": "2026-12-18T14:19:13.052Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1790,7 +1970,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.806Z",
+      "lastChecked": "2026-12-18T14:19:13.888Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1800,7 +1980,7 @@
       "id": 267114287127778,
       "url": "https://gg.deals/freebie/another-surprise-freebie-from-epic-is-here-and-its-hopping-with-bunnies/",
       "created": "2026-12-15T16:06:18.740Z",
-      "updated": "2026-12-18T07:23:38.806Z",
+      "updated": "2026-12-18T14:19:13.888Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1835,7 +2015,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.805Z",
+      "lastChecked": "2026-12-18T14:19:13.886Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1845,7 +2025,7 @@
       "id": 244719954693378,
       "url": "https://gg.deals/freebie/europa-universalis-v-is-free-to-play-on-steam-until-december-17/",
       "created": "2026-12-15T16:06:18.739Z",
-      "updated": "2026-12-18T07:23:38.805Z",
+      "updated": "2026-12-18T14:19:13.886Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1880,7 +2060,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.804Z",
+      "lastChecked": "2026-12-18T14:19:13.885Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1890,7 +2070,7 @@
       "id": 222363484260245,
       "url": "https://gg.deals/freebie/onimusha-way-of-the-sword-has-three-free-dlc-for-all-players-to-grab-right-now/",
       "created": "2026-12-15T16:06:18.738Z",
-      "updated": "2026-12-18T07:23:38.804Z",
+      "updated": "2026-12-18T14:19:13.885Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1925,7 +2105,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:39.108Z",
+      "lastChecked": "2026-12-18T14:19:14.069Z",
       "source": "SaveaLoonie · Canada",
       "sources": [
         "SaveaLoonie · Canada"
@@ -1935,7 +2115,7 @@
       "id": 248211167161111,
       "url": "https://www.savealoonie.com/shopping-deals/free-wonder-aircrisp-pull-aparts/",
       "created": "2026-12-15T16:06:18.684Z",
-      "updated": "2026-12-18T07:23:39.108Z",
+      "updated": "2026-12-18T14:19:14.069Z",
       "sourceRegion": "Canada"
     },
     {
@@ -2015,7 +2195,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:41.509Z",
+      "lastChecked": "2026-12-18T14:19:16.268Z",
       "source": "Québec Gratuit · Québec",
       "sources": [
         "Québec Gratuit · Québec"
@@ -2025,7 +2205,7 @@
       "id": 18851151546418,
       "url": "https://www.quebec-gratuit.com/reclamez-10-depicerie-gratuite/",
       "created": "2026-12-14T22:18:25.072Z",
-      "updated": "2026-12-18T07:23:41.509Z",
+      "updated": "2026-12-18T14:19:16.268Z",
       "sourceRegion": "Canada"
     },
     {
@@ -2060,7 +2240,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:41.506Z",
+      "lastChecked": "2026-12-18T14:19:16.263Z",
       "source": "Québec Gratuit · Québec",
       "sources": [
         "Québec Gratuit · Québec"
@@ -2070,7 +2250,7 @@
       "id": 75238273831649,
       "url": "https://www.quebec-gratuit.com/echantillons-gratuits-du-shampooing-sec-en-poudre-batiste/",
       "created": "2026-12-14T22:18:25.066Z",
-      "updated": "2026-12-18T07:23:41.506Z",
+      "updated": "2026-12-18T14:19:16.263Z",
       "sourceRegion": "Canada"
     },
     {
@@ -2285,7 +2465,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.809Z",
+      "lastChecked": "2026-12-18T14:19:13.893Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -2295,7 +2475,7 @@
       "id": 13571784915862,
       "url": "https://gg.deals/freebie/was-8-now-free-grab-the-last-delivery-man-on-earth-for-your-steam-collection/",
       "created": "2026-12-14T22:18:22.367Z",
-      "updated": "2026-12-18T07:23:38.809Z",
+      "updated": "2026-12-18T14:19:13.893Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -2330,7 +2510,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.808Z",
+      "lastChecked": "2026-12-18T14:19:13.891Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -2340,7 +2520,7 @@
       "id": 149202409226616,
       "url": "https://gg.deals/freebie/free-letter-quest-grimms-journey-remastered-steam-keys-return-to-fanatical-for-a-limited-time/",
       "created": "2026-12-14T22:18:22.366Z",
-      "updated": "2026-12-18T07:23:38.808Z",
+      "updated": "2026-12-18T14:19:13.891Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -2375,7 +2555,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.807Z",
+      "lastChecked": "2026-12-18T14:19:13.890Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -2385,7 +2565,7 @@
       "id": 126867159426561,
       "url": "https://gg.deals/freebie/the-sims-4s-december-14-free-maker-drop-lights-up-the-holidays-with-a-cozy-armchair/",
       "created": "2026-12-14T22:18:22.365Z",
-      "updated": "2026-12-18T07:23:38.807Z",
+      "updated": "2026-12-18T14:19:13.890Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -2420,7 +2600,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.807Z",
+      "lastChecked": "2026-12-18T14:19:13.889Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -2430,7 +2610,7 @@
       "id": 22544197441583,
       "url": "https://gg.deals/freebie/get-brimstone-brawlers-free-on-steam-ahead-of-its-full-release-later-this-week/",
       "created": "2026-12-14T22:18:22.364Z",
-      "updated": "2026-12-18T07:23:38.807Z",
+      "updated": "2026-12-18T14:19:13.889Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -2510,17 +2690,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-14T22:18:22.230Z",
+      "lastChecked": "2026-12-18T14:19:13.057Z",
       "source": "The Freebie Guy · flux public",
       "sources": [
         "The Freebie Guy · flux public"
       ],
-      "published": "Mon, 14 Dec 2026 17:48:49 +0000",
+      "published": "Fri, 18 Dec 2026 12:34:49 +0000",
       "observedText": "Head to select SONIC locations on Friday, December 18th, to score a FREE limited-edition Corn Dog Ornament with the purchase of a Santa Slush Float! Starting at opening, the first 25 guests at each participating location will receive a free ornament, while supplies last. This giveaway will be available at participating SONIC locations in the following cities and surrounding areas: Dallas-Fort Worth, TX Houston, TX Oklahoma City, OK Nashville, TN Kansas City, MO The new Santa Slush Float features cherry and sweet vanilla flavors blended into an icy Slush, layered with creamy vanilla soft serve, topped with a cherry and served in a festive Santa-themed cup. Continue reading Free Corn Dog Ornament with Santa Slush Purchase at Sonic on December 18th! at The Freebie Guy®.",
       "id": 174076614857494,
       "url": "https://thefreebieguy.com/sonic-deals/",
       "created": "2026-12-14T22:18:22.230Z",
-      "updated": "2026-12-14T22:18:22.230Z",
+      "updated": "2026-12-18T14:19:13.057Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -2780,7 +2960,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:39.116Z",
+      "lastChecked": "2026-12-18T14:19:14.080Z",
       "source": "SaveaLoonie · Canada",
       "sources": [
         "SaveaLoonie · Canada"
@@ -2790,7 +2970,7 @@
       "id": 122743513370345,
       "url": "https://www.savealoonie.com/contest-giveaways/kinder-contest/",
       "created": "2026-12-13T00:39:55.497Z",
-      "updated": "2026-12-18T07:23:39.116Z",
+      "updated": "2026-12-18T14:19:14.080Z",
       "sourceRegion": "Canada"
     },
     {
@@ -3154,8 +3334,8 @@
       "sourceRegion": "Inconnue"
     },
     {
-      "title": "Kohl’s Cash Ultimate Giveaway Today Only | Score Up to $100 in Kohl’s Cash",
-      "description": "Kohl’s is giving away Free Kohl’s Cash at all of their stores, and you could score up to $100! The first 100 on December every weekend before Christmas will receive Mystery Kohl’s Cash at the door- open it up to reveal your prize! It could be anywhere from $5 – $100! There is a limit of one mystery Kohl’s Cash coupon per household, and you can use it in-store only. Not sure what to grab with your Kohl’s Cash? Continue reading Kohl’s Cash Ultimate Giveaway Today Only | Score Up to $100 in Kohl’s Cash at The Freebie Guy®.",
+      "title": "Kohl’s Cash Ultimate Giveaway December 19 & 20! | Score Up to $100 in Kohl’s Cash",
+      "description": "Kohl’s is giving away Free Kohl’s Cash at all of their stores, and you could score up to $100! The first 100 on December 19th & 20th will receive Mystery Kohl’s Cash at the door- open it up to reveal your prize! It could be anywhere from $5 – $100! There is a limit of one mystery Kohl’s Cash coupon per household, and you can use it in-store only. Not sure what to grab with your Kohl’s Cash? Continue reading Kohl’s Cash Ultimate Giveaway December 19 & 20! | Score Up to $100 in Kohl’s Cash at The Freebie Guy®.",
       "site": "thefreebieguy.com",
       "category": "Concours",
       "reward": "Inconnue",
@@ -3185,17 +3365,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-13T13:54:50.691Z",
+      "lastChecked": "2026-12-18T14:19:13.005Z",
       "source": "The Freebie Guy · flux public",
       "sources": [
         "The Freebie Guy · flux public"
       ],
-      "published": "Sun, 13 Dec 2026 12:11:45 +0000",
-      "observedText": "Kohl’s is giving away Free Kohl’s Cash at all of their stores, and you could score up to $100! The first 100 on December every weekend before Christmas will receive Mystery Kohl’s Cash at the door- open it up to reveal your prize! It could be anywhere from $5 – $100! There is a limit of one mystery Kohl’s Cash coupon per household, and you can use it in-store only. Not sure what to grab with your Kohl’s Cash? Continue reading Kohl’s Cash Ultimate Giveaway Today Only | Score Up to $100 in Kohl’s Cash at The Freebie Guy®.",
+      "published": "Fri, 18 Dec 2026 13:51:45 +0000",
+      "observedText": "Kohl’s is giving away Free Kohl’s Cash at all of their stores, and you could score up to $100! The first 100 on December 19th & 20th will receive Mystery Kohl’s Cash at the door- open it up to reveal your prize! It could be anywhere from $5 – $100! There is a limit of one mystery Kohl’s Cash coupon per household, and you can use it in-store only. Not sure what to grab with your Kohl’s Cash? Continue reading Kohl’s Cash Ultimate Giveaway December 19 & 20! | Score Up to $100 in Kohl’s Cash at The Freebie Guy®.",
       "id": 107454191927058,
       "url": "https://thefreebieguy.com/kohls-cash-ultimate-giveaway-event/",
       "created": "2026-12-12T08:45:12.229Z",
-      "updated": "2026-12-13T13:54:50.691Z",
+      "updated": "2026-12-18T14:19:13.005Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -3320,7 +3500,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:39.114Z",
+      "lastChecked": "2026-12-18T14:19:14.078Z",
       "source": "SaveaLoonie · Canada",
       "sources": [
         "SaveaLoonie · Canada"
@@ -3330,7 +3510,7 @@
       "id": 76170049442778,
       "url": "https://www.savealoonie.com/contest-giveaways/reebee-contest/",
       "created": "2026-12-11T17:04:13.437Z",
-      "updated": "2026-12-18T07:23:39.114Z",
+      "updated": "2026-12-18T14:19:14.078Z",
       "sourceRegion": "Canada"
     },
     {
@@ -3950,7 +4130,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.798Z",
+      "lastChecked": "2026-12-18T14:19:13.876Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -3960,7 +4140,7 @@
       "id": 215442930622250,
       "url": "https://gg.deals/freebie/epics-first-mystery-giveaway-is-even-better-than-a-aaa-game/",
       "created": "2026-12-11T01:26:10.213Z",
-      "updated": "2026-12-18T07:23:38.798Z",
+      "updated": "2026-12-18T14:19:13.876Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -5044,8 +5224,8 @@
       "sourceRegion": "Canada"
     },
     {
-      "title": "Hi-Chew’s 12 Days of Chewmas! Score a new FREE Gift Every Day Through 12/18!",
-      "description": "Hi-Chew is here with a brand new fun promotion for the 2026 holiday season. This year, they have announced the “12 Days of Chewmas.” From December 7 to December 18, every day starting at 3:30 p.m. EST, Hi-Chew will be giving away a fun new holiday prize! These are available while supplies last.. So be ready. These drops usually sell out in seconds! Day 11 (December 17): One Last Chew-prise Blind Drop Day 12 (December 18): Chew Crew Varsity Jacket – Holiday Edition DETAILS/CLAIM HERE Continue reading Hi-Chew’s 12 Days of Chewmas! Score a new FREE Gift Every Day Through 12/18! at The Freebie Guy®.",
+      "title": "Hi-Chew’s 12 Days of Chewmas! Last Day to Try and Score a FREE Gift!",
+      "description": "Hi-Chew is here with a brand new fun promotion for the 2026 holiday season. This year, they have announced the “12 Days of Chewmas.” From December 7 to December 18, every day starting at 3:30 p.m. EST, Hi-Chew will be giving away a fun new holiday prize! These are available while supplies last.. So be ready. These drops usually sell out in seconds! Day 12 (December 18): Chew Crew Varsity Jacket – Holiday Edition DETAILS/CLAIM HERE Continue reading Hi-Chew’s 12 Days of Chewmas! Last Day to Try and Score a FREE Gift! at The Freebie Guy®.",
       "site": "thefreebieguy.com",
       "category": "Cadeau physique",
       "reward": "Inconnue",
@@ -5075,17 +5255,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-17T18:43:30.815Z",
+      "lastChecked": "2026-12-18T14:19:13.108Z",
       "source": "The Freebie Guy · flux public",
       "sources": [
         "The Freebie Guy · flux public"
       ],
-      "published": "Thu, 17 Dec 2026 12:51:16 +0000",
-      "observedText": "Hi-Chew is here with a brand new fun promotion for the 2026 holiday season. This year, they have announced the “12 Days of Chewmas.” From December 7 to December 18, every day starting at 3:30 p.m. EST, Hi-Chew will be giving away a fun new holiday prize! These are available while supplies last.. So be ready. These drops usually sell out in seconds! Day 11 (December 17): One Last Chew-prise Blind Drop Day 12 (December 18): Chew Crew Varsity Jacket – Holiday Edition DETAILS/CLAIM HERE Continue reading Hi-Chew’s 12 Days of Chewmas! Score a new FREE Gift Every Day Through 12/18! at The Freebie Guy®.",
+      "published": "Fri, 18 Dec 2026 12:14:16 +0000",
+      "observedText": "Hi-Chew is here with a brand new fun promotion for the 2026 holiday season. This year, they have announced the “12 Days of Chewmas.” From December 7 to December 18, every day starting at 3:30 p.m. EST, Hi-Chew will be giving away a fun new holiday prize! These are available while supplies last.. So be ready. These drops usually sell out in seconds! Day 12 (December 18): Chew Crew Varsity Jacket – Holiday Edition DETAILS/CLAIM HERE Continue reading Hi-Chew’s 12 Days of Chewmas! Last Day to Try and Score a FREE Gift! at The Freebie Guy®.",
       "id": 88899207336013,
       "url": "https://thefreebieguy.com/hi-chews-12-days-of-chewmas-score-a-new-free-gift-every-day-through-12-18/",
       "created": "2026-12-09T04:54:38.980Z",
-      "updated": "2026-12-17T18:43:30.815Z",
+      "updated": "2026-12-18T14:19:13.108Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -5300,7 +5480,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.231Z",
+      "lastChecked": "2026-12-18T14:19:13.852Z",
       "source": "Canadian Free Stuff · Canada",
       "sources": [
         "Canadian Free Stuff · Canada"
@@ -5310,7 +5490,7 @@
       "id": 43911993913351,
       "url": "https://www.canadianfreestuff.com/nintendo-canada-contest/",
       "created": "2026-12-08T20:15:20.853Z",
-      "updated": "2026-12-18T07:23:38.231Z",
+      "updated": "2026-12-18T14:19:13.852Z",
       "sourceRegion": "Canada"
     },
     {
@@ -6020,17 +6200,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-08T07:55:23.217Z",
+      "lastChecked": "2026-12-18T14:19:13.197Z",
       "source": "The Freebie Guy · flux public",
       "sources": [
         "The Freebie Guy · flux public"
       ],
-      "published": "Mon, 07 Dec 2026 21:00:27 +0000",
+      "published": "Fri, 18 Dec 2026 12:00:27 +0000",
       "observedText": "Papa John’s Deals, Rewards, and Latest Specials Papa John’s 12 Days of Deals runs through December 18, 2026, with a new daily offer for Papa Rewards members. To claim the daily drops, check the Papa Johns Specials Page or log into your rewards account in the app or online. Looking for the latest Papa John’s deals and specials? We’re sharing the newest coupons, limited-time offers, rewards perks, and seasonal menu items so you can save money the next time you visit Papa John’s. Continue reading Papa John’s Deals & Promo Codes | 12 Days of Deals through December 18th! at The Freebie Guy®.",
       "id": 19030733029853,
       "url": "https://thefreebieguy.com/papa-johns-coupons-promo-codes/",
       "created": "2026-12-07T22:45:25.353Z",
-      "updated": "2026-12-08T07:55:23.217Z",
+      "updated": "2026-12-18T14:19:13.197Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -7024,8 +7204,8 @@
       "sourceRegion": "Canada"
     },
     {
-      "title": "Murphy USA 30 Days of Deals | Free Frito Chips!",
-      "description": "Murphy USA is celebrating its 30th anniversary with a “30 Days of Deals” holiday event from December 1-30. To score these rewards, you must download the Murphy Drive Rewards app, log into your account, and activate the “Deal of the Day” each morning before scanning your app barcode at checkout. December 1: 100 Grand, Butterfinger, Crunch, Baby Ruth December 2: Fountain Drink – Small / Sargento String Cheese 1oz December 3: 100 Grand, Butterfinger, Crunch, Baby Ruth December 4: Werther’s Peg Bags December 5: Mentos Rolls December 6: Small Hot Coffee / Sargento String Cheese 1oz December 7: Perigea Energy Shot December 8: Liquid Death 19.2oz December 9: Scripto (Lighter) December 10: Small Fountain Drink / Sargento String Cheese 1oz December 11: 100 Grand, Butterfinger, Crunch, Baby Ruth December 12: $0.30 each Dasani 20oz December 13: Jarritos 12.5oz December 14: WIP (Caffeine Pouches) December 15: Arizona Tea 22oz December 16: $0.30 each Storm Energy 12oz December 17: Frito Chips – Single Serve December 18: Mamba Sticks / On Plus (Nicotine Pouches)! Continue reading Murphy USA 30 Days of Deals | Free Frito Chips! at The Freebie Guy®.",
+      "title": "Murphy USA 30 Days of Deals | Free Mamba Sticks",
+      "description": "Murphy USA is celebrating its 30th anniversary with a “30 Days of Deals” holiday event from December 1-30. To score these rewards, you must download the Murphy Drive Rewards app, log into your account, and activate the “Deal of the Day” each morning before scanning your app barcode at checkout. December 1: 100 Grand, Butterfinger, Crunch, Baby Ruth December 2: Fountain Drink – Small / Sargento String Cheese 1oz December 3: 100 Grand, Butterfinger, Crunch, Baby Ruth December 4: Werther’s Peg Bags December 5: Mentos Rolls December 6: Small Hot Coffee / Sargento String Cheese 1oz December 7: Perigea Energy Shot December 8: Liquid Death 19.2oz December 9: Scripto (Lighter) December 10: Small Fountain Drink / Sargento String Cheese 1oz December 11: 100 Grand, Butterfinger, Crunch, Baby Ruth December 12: $0.30 each Dasani 20oz December 13: Jarritos 12.5oz December 14: WIP (Caffeine Pouches) December 15: Arizona Tea 22oz December 16: $0.30 each Storm Energy 12oz December 17: Frito Chips – Single Serve December 18: Mamba Sticks / On Plus (Nicotine Pouches) December 19: Proper Wild December 20: $0.30 each Perigea Water 1L December 21: $0.30 each Monster Energy 20oz December 22: $0.30 each Monster Java Dubai Chocolate 16oz December 23: Perigea Energy December 24: $0.30 each Coke and Coke Zero 20oz December 25: Fuel $0.30 off per gallon December 26: FLRT Energy Drink December 27: Perigea Engery Shot December 28: $0.30 each Bug Juice 10oz December 29: $0.30 each Red Bull December 30: $0.30 each C4 16oz December 31: $0.30 each Bloom 12oz FIND A LOCATION HERE Continue reading Murphy USA 30 Days of Deals | Free Mamba Sticks at The Freebie Guy®.",
       "site": "thefreebieguy.com",
       "category": "Récompense monétaire",
       "reward": "Inconnue",
@@ -7055,17 +7235,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-17T18:43:30.816Z",
+      "lastChecked": "2026-12-18T14:19:13.166Z",
       "source": "The Freebie Guy · flux public",
       "sources": [
         "The Freebie Guy · flux public"
       ],
-      "published": "Thu, 17 Dec 2026 12:44:54 +0000",
-      "observedText": "Murphy USA is celebrating its 30th anniversary with a “30 Days of Deals” holiday event from December 1-30. To score these rewards, you must download the Murphy Drive Rewards app, log into your account, and activate the “Deal of the Day” each morning before scanning your app barcode at checkout. December 1: 100 Grand, Butterfinger, Crunch, Baby Ruth December 2: Fountain Drink – Small / Sargento String Cheese 1oz December 3: 100 Grand, Butterfinger, Crunch, Baby Ruth December 4: Werther’s Peg Bags December 5: Mentos Rolls December 6: Small Hot Coffee / Sargento String Cheese 1oz December 7: Perigea Energy Shot December 8: Liquid Death 19.2oz December 9: Scripto (Lighter) December 10: Small Fountain Drink / Sargento String Cheese 1oz December 11: 100 Grand, Butterfinger, Crunch, Baby Ruth December 12: $0.30 each Dasani 20oz December 13: Jarritos 12.5oz December 14: WIP (Caffeine Pouches) December 15: Arizona Tea 22oz December 16: $0.30 each Storm Energy 12oz December 17: Frito Chips – Single Serve December 18: Mamba Sticks / On Plus (Nicotine Pouches)! Continue reading Murphy USA 30 Days of Deals | Free Frito Chips! at The Freebie Guy®.",
+      "published": "Fri, 18 Dec 2026 12:00:54 +0000",
+      "observedText": "Murphy USA is celebrating its 30th anniversary with a “30 Days of Deals” holiday event from December 1-30. To score these rewards, you must download the Murphy Drive Rewards app, log into your account, and activate the “Deal of the Day” each morning before scanning your app barcode at checkout. December 1: 100 Grand, Butterfinger, Crunch, Baby Ruth December 2: Fountain Drink – Small / Sargento String Cheese 1oz December 3: 100 Grand, Butterfinger, Crunch, Baby Ruth December 4: Werther’s Peg Bags December 5: Mentos Rolls December 6: Small Hot Coffee / Sargento String Cheese 1oz December 7: Perigea Energy Shot December 8: Liquid Death 19.2oz December 9: Scripto (Lighter) December 10: Small Fountain Drink / Sargento String Cheese 1oz December 11: 100 Grand, Butterfinger, Crunch, Baby Ruth December 12: $0.30 each Dasani 20oz December 13: Jarritos 12.5oz December 14: WIP (Caffeine Pouches) December 15: Arizona Tea 22oz December 16: $0.30 each Storm Energy 12oz December 17: Frito Chips – Single Serve December 18: Mamba Sticks / On Plus (Nicotine Pouches) December 19: Proper Wild December 20: $0.30 each Perigea Water 1L December 21: $0.30 each Monster Energy 20oz December 22: $0.30 each Monster Java Dubai Chocolate 16oz December 23: Perigea Energy December 24: $0.30 each Coke and Coke Zero 20oz December 25: Fuel $0.30 off per gallon December 26: FLRT Energy Drink December 27: Perigea Engery Shot December 28: $0.30 each Bug Juice 10oz December 29: $0.30 each Red Bull December 30: $0.30 each C4 16oz December 31: $0.30 each Bloom 12oz FIND A LOCATION HERE Continue reading Murphy USA 30 Days of Deals | Free Mamba Sticks at The Freebie Guy®.",
       "id": 16749637288411,
       "url": "https://thefreebieguy.com/murphy-usa-days-of-deals/",
       "created": "2026-12-04T13:49:38.574Z",
-      "updated": "2026-12-17T18:43:30.816Z",
+      "updated": "2026-12-18T14:19:13.166Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -7145,7 +7325,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.795Z",
+      "lastChecked": "2026-12-18T14:19:13.872Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -7155,7 +7335,7 @@
       "id": 123636333864025,
       "url": "https://gg.deals/freebie/epic-mystery-freebies-holiday-2026/",
       "created": "2026-12-04T03:37:14.528Z",
-      "updated": "2026-12-18T07:23:38.795Z",
+      "updated": "2026-12-18T14:19:13.872Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -8855,7 +9035,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.801Z",
+      "lastChecked": "2026-12-18T14:19:13.880Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -8865,7 +9045,7 @@
       "id": 194741997225750,
       "url": "https://gg.deals/freebie/switchmas-2026/",
       "created": "2026-12-02T03:19:13.281Z",
-      "updated": "2026-12-18T07:23:38.801Z",
+      "updated": "2026-12-18T14:19:13.880Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -9499,8 +9679,8 @@
       "sourceRegion": "Canada"
     },
     {
-      "title": "24 Days of Casey’s Rewards – Free Electrolit Drink!",
-      "description": "Casey’s is launching its “24 Days of Casey’s Rewards” promotion, running daily from December 1 through December 24, offering members a new surprise deal in the mobile app each day through Christmas Eve. The festive event kicks off with a free Mega Slice of pizza with any qualifying in-store purchase (excluding fuel), and the collective daily offers accumulate to a total value of over $60. December 1: Free Mega Slice (Email, Push, App, Inbox) December 2: Free Hostess Single December 3: Free BANG 16oz December 4: Free Cookie (App Push) December 5: Free Popcorn December 6: Free Nerds Share Size (Email) December 7: Free Mamba Share Size December 8: Free Mtn Dew 20oz December 9: Free Nature Valley December 10: Free 5-Hour Energy December 11: Free Med Fountain (App Push) December 12: Free Mini Donuts December 13: Free Sour Patch Kids King (Email) December 14: Free Small Coffee December 15: Free Casey’s Sparkling (App Push) December 16: Free Trident Single December 17: Free Electrolit (App Push) December 18: Free Hi-Chew Stick December 19: Free Planters Nuts December 20: Free Casey’s Meat Stick (Email) December 21: Free Bubbl’r (App Push) December 22: Free Neuro Gum December 23: Free Lindt Truffle Bar (App Push) December 24: Free Flavored UP Water December 25: Free Reese’s Tree To redeem these deals, which are available while supplies last at participating locations, over 11 million Casey’s Rewards members must manually save each daily coupon in the app prior to checkout. Continue reading 24 Days of Casey’s Rewards – Free Electrolit Drink! at The Freebie Guy®.",
+      "title": "24 Days of Casey’s Rewards – Free Hi-Chew Stick",
+      "description": "Casey’s is launching its “24 Days of Casey’s Rewards” promotion, running daily from December 1 through December 24, offering members a new surprise deal in the mobile app each day through Christmas Eve. The festive event kicks off with a free Mega Slice of pizza with any qualifying in-store purchase (excluding fuel), and the collective daily offers accumulate to a total value of over $60. December 1: Free Mega Slice (Email, Push, App, Inbox) December 2: Free Hostess Single December 3: Free BANG 16oz December 4: Free Cookie (App Push) December 5: Free Popcorn December 6: Free Nerds Share Size (Email) December 7: Free Mamba Share Size December 8: Free Mtn Dew 20oz December 9: Free Nature Valley December 10: Free 5-Hour Energy December 11: Free Med Fountain (App Push) December 12: Free Mini Donuts December 13: Free Sour Patch Kids King (Email) December 14: Free Small Coffee December 15: Free Casey’s Sparkling (App Push) December 16: Free Trident Single December 17: Free Electrolit (App Push) December 18: Free Hi-Chew Stick December 19: Free Planters Nuts December 20: Free Casey’s Meat Stick (Email) December 21: Free Bubbl’r (App Push) December 22: Free Neuro Gum December 23: Free Lindt Truffle Bar (App Push) December 24: Free Flavored UP Water December 25: Free Reese’s Tree To redeem these deals, which are available while supplies last at participating locations, over 11 million Casey’s Rewards members must manually save each daily coupon in the app prior to checkout. Continue reading 24 Days of Casey’s Rewards – Free Hi-Chew Stick at The Freebie Guy®.",
       "site": "thefreebieguy.com",
       "category": "Code promotionnel",
       "reward": "Inconnue",
@@ -9530,17 +9710,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-17T18:43:30.818Z",
+      "lastChecked": "2026-12-18T14:19:13.116Z",
       "source": "The Freebie Guy · flux public",
       "sources": [
         "The Freebie Guy · flux public"
       ],
-      "published": "Thu, 17 Dec 2026 12:43:11 +0000",
-      "observedText": "Casey’s is launching its “24 Days of Casey’s Rewards” promotion, running daily from December 1 through December 24, offering members a new surprise deal in the mobile app each day through Christmas Eve. The festive event kicks off with a free Mega Slice of pizza with any qualifying in-store purchase (excluding fuel), and the collective daily offers accumulate to a total value of over $60. December 1: Free Mega Slice (Email, Push, App, Inbox) December 2: Free Hostess Single December 3: Free BANG 16oz December 4: Free Cookie (App Push) December 5: Free Popcorn December 6: Free Nerds Share Size (Email) December 7: Free Mamba Share Size December 8: Free Mtn Dew 20oz December 9: Free Nature Valley December 10: Free 5-Hour Energy December 11: Free Med Fountain (App Push) December 12: Free Mini Donuts December 13: Free Sour Patch Kids King (Email) December 14: Free Small Coffee December 15: Free Casey’s Sparkling (App Push) December 16: Free Trident Single December 17: Free Electrolit (App Push) December 18: Free Hi-Chew Stick December 19: Free Planters Nuts December 20: Free Casey’s Meat Stick (Email) December 21: Free Bubbl’r (App Push) December 22: Free Neuro Gum December 23: Free Lindt Truffle Bar (App Push) December 24: Free Flavored UP Water December 25: Free Reese’s Tree To redeem these deals, which are available while supplies last at participating locations, over 11 million Casey’s Rewards members must manually save each daily coupon in the app prior to checkout. Continue reading 24 Days of Casey’s Rewards – Free Electrolit Drink! at The Freebie Guy®.",
+      "published": "Fri, 18 Dec 2026 12:12:11 +0000",
+      "observedText": "Casey’s is launching its “24 Days of Casey’s Rewards” promotion, running daily from December 1 through December 24, offering members a new surprise deal in the mobile app each day through Christmas Eve. The festive event kicks off with a free Mega Slice of pizza with any qualifying in-store purchase (excluding fuel), and the collective daily offers accumulate to a total value of over $60. December 1: Free Mega Slice (Email, Push, App, Inbox) December 2: Free Hostess Single December 3: Free BANG 16oz December 4: Free Cookie (App Push) December 5: Free Popcorn December 6: Free Nerds Share Size (Email) December 7: Free Mamba Share Size December 8: Free Mtn Dew 20oz December 9: Free Nature Valley December 10: Free 5-Hour Energy December 11: Free Med Fountain (App Push) December 12: Free Mini Donuts December 13: Free Sour Patch Kids King (Email) December 14: Free Small Coffee December 15: Free Casey’s Sparkling (App Push) December 16: Free Trident Single December 17: Free Electrolit (App Push) December 18: Free Hi-Chew Stick December 19: Free Planters Nuts December 20: Free Casey’s Meat Stick (Email) December 21: Free Bubbl’r (App Push) December 22: Free Neuro Gum December 23: Free Lindt Truffle Bar (App Push) December 24: Free Flavored UP Water December 25: Free Reese’s Tree To redeem these deals, which are available while supplies last at participating locations, over 11 million Casey’s Rewards members must manually save each daily coupon in the app prior to checkout. Continue reading 24 Days of Casey’s Rewards – Free Hi-Chew Stick at The Freebie Guy®.",
       "id": 204434665335754,
       "url": "https://thefreebieguy.com/free-stuff-at-caseys/",
       "created": "2026-12-01T06:22:39.265Z",
-      "updated": "2026-12-17T18:43:30.818Z",
+      "updated": "2026-12-18T14:19:13.117Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -10610,7 +10790,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.786Z",
+      "lastChecked": "2026-12-18T14:19:13.867Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -10620,7 +10800,7 @@
       "id": 63468980311862,
       "url": "https://gg.deals/freebie/the-sims-4-is-offering-13-dlcs-free-to-players-for-a-limited-time/",
       "created": "2026-11-27T20:15:05.241Z",
-      "updated": "2026-12-18T07:23:38.786Z",
+      "updated": "2026-12-18T14:19:13.867Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -12905,17 +13085,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-11-24T04:51:37.368Z",
+      "lastChecked": "2026-12-18T14:19:13.733Z",
       "source": "Canadian Free Stuff · Canada",
       "sources": [
         "Canadian Free Stuff · Canada"
       ],
-      "published": "Sun, 22 Nov 2026 15:10:49 +0000",
+      "published": "Fri, 18 Dec 2026 13:44:49 +0000",
       "observedText": "Hallmark Canada is such a famous brand, and I love the store! If you like the store, I’m sure you are a Hallmark Rewards Member! And now, they have some super sweet deals, and I plan to stop in and purchase some things! Hallmark Canada Coupon & Savings: Get a Free card (w/purchase) + Christmas Offers!",
       "id": 30883501793124,
       "url": "https://www.canadianfreestuff.com/hallmark-canada-coupon/",
       "created": "2026-11-22T19:27:29.647Z",
-      "updated": "2026-11-24T04:51:37.368Z",
+      "updated": "2026-12-18T14:19:13.733Z",
       "sourceRegion": "Canada"
     },
     {
@@ -15830,7 +16010,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.232Z",
+      "lastChecked": "2026-12-18T14:19:13.853Z",
       "source": "Canadian Free Stuff · Canada",
       "sources": [
         "Canadian Free Stuff · Canada"
@@ -15840,7 +16020,7 @@
       "id": 225784480173621,
       "url": "https://www.canadianfreestuff.com/new-york-fries-canada-coupons-discounts/",
       "created": "2026-11-16T20:32:56.713Z",
-      "updated": "2026-12-18T07:23:38.232Z",
+      "updated": "2026-12-18T14:19:13.853Z",
       "sourceRegion": "Canada"
     },
     {
@@ -16339,8 +16519,8 @@
       "sourceRegion": "Inconnue"
     },
     {
-      "title": "Score a Free Digital Holiday Movie w/ Verizon Rewards This Week!",
-      "description": "Verizon has a brand-new loyalty program… and with it, some super exciting things! Our favorite? Weekly sweepstakes + daily freebie drops! Pretty exciting, right!? If you are a Verizon customer, this is huge! Finally, something similar to T-Mobile Tuesdays… but for Verizon customers instead! Every drop happens at 3 p.m. EST. Here are the drops to look forward to this week: Thursday, December 17, 2026 – Get a Free Digital Holiday Movie Friday, December 18, 2026 – Free $15 Disney Gift Card! In addition, Verizon will be releasing a brand-new sweepstakes every Monday! Continue reading Score a Free Digital Holiday Movie w/ Verizon Rewards This Week! at The Freebie Guy®.",
+      "title": "Score a Free $15 Disney Gift Card w/ Verizon Rewards This Week!",
+      "description": "Verizon has a brand-new loyalty program… and with it, some super exciting things! Our favorite? Weekly sweepstakes + daily freebie drops! Pretty exciting, right!? If you are a Verizon customer, this is huge! Finally, something similar to T-Mobile Tuesdays… but for Verizon customers instead! Every drop happens at 3 p.m. EST. Here are the drops to look forward to this week: Friday, December 18, 2026 – Free $15 Disney Gift Card! In addition, Verizon will be releasing a brand-new sweepstakes every Monday! Continue reading Score a Free $15 Disney Gift Card w/ Verizon Rewards This Week! at The Freebie Guy®.",
       "site": "thefreebieguy.com",
       "category": "Concours",
       "reward": "Inconnue",
@@ -16370,17 +16550,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-17T13:48:38.334Z",
+      "lastChecked": "2026-12-18T14:19:13.089Z",
       "source": "The Freebie Guy · flux public",
       "sources": [
         "The Freebie Guy · flux public"
       ],
-      "published": "Thu, 17 Dec 2026 12:10:33 +0000",
-      "observedText": "Verizon has a brand-new loyalty program… and with it, some super exciting things! Our favorite? Weekly sweepstakes + daily freebie drops! Pretty exciting, right!? If you are a Verizon customer, this is huge! Finally, something similar to T-Mobile Tuesdays… but for Verizon customers instead! Every drop happens at 3 p.m. EST. Here are the drops to look forward to this week: Thursday, December 17, 2026 – Get a Free Digital Holiday Movie Friday, December 18, 2026 – Free $15 Disney Gift Card! In addition, Verizon will be releasing a brand-new sweepstakes every Monday! Continue reading Score a Free Digital Holiday Movie w/ Verizon Rewards This Week! at The Freebie Guy®.",
+      "published": "Fri, 18 Dec 2026 12:25:33 +0000",
+      "observedText": "Verizon has a brand-new loyalty program… and with it, some super exciting things! Our favorite? Weekly sweepstakes + daily freebie drops! Pretty exciting, right!? If you are a Verizon customer, this is huge! Finally, something similar to T-Mobile Tuesdays… but for Verizon customers instead! Every drop happens at 3 p.m. EST. Here are the drops to look forward to this week: Friday, December 18, 2026 – Free $15 Disney Gift Card! In addition, Verizon will be releasing a brand-new sweepstakes every Monday! Continue reading Score a Free $15 Disney Gift Card w/ Verizon Rewards This Week! at The Freebie Guy®.",
       "id": 16406438339910,
       "url": "https://thefreebieguy.com/possible-freebie-from-verizon/",
       "created": "2026-11-13T21:39:32.027Z",
-      "updated": "2026-12-17T13:48:38.334Z",
+      "updated": "2026-12-18T14:19:13.089Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -17315,7 +17495,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:39.217Z",
+      "lastChecked": "2026-12-18T14:19:15.150Z",
       "source": "Freebies Canada · Canada",
       "sources": [
         "Freebies Canada · Canada"
@@ -17325,7 +17505,7 @@
       "id": 177123616008622,
       "url": "https://freebiescanada.ca/free-2027-telus-critter-calendar/",
       "created": "2026-11-12T03:45:01.390Z",
-      "updated": "2026-12-18T07:23:39.217Z",
+      "updated": "2026-12-18T14:19:15.150Z",
       "sourceRegion": "Canada"
     },
     {
@@ -18589,8 +18769,8 @@
       "sourceRegion": "Inconnue"
     },
     {
-      "title": "Dunkin’ Deals & Freebies | Free Coffee Every Wednesday, $2 Drinks + Free Tote on 12/18!",
-      "description": "The Best Dunkin Deals & Freebies! Dunkin’ is officially sleighing the season with a whole new holiday menu featuring Sugar Cookie Drinks, Doughnuts, and so much more! Plus, check your Dunkin account as you may have scored an offer for a FREE Drink every Wednesday for the rest of the year OR a $2 every day drink offer! This varies by account, but we’ve seen tons scoring it! Dec. Continue reading Dunkin’ Deals & Freebies | Free Coffee Every Wednesday, $2 Drinks + Free Tote on 12/18! at The Freebie Guy®.",
+      "title": "Dunkin’ Deals & Freebies | Free Dunkin Tote w/ 6+ Donuts Today Only",
+      "description": "The Best Dunkin Deals & Freebies! Dunkin’ is officially sleighing the season with a whole new holiday menu featuring Sugar Cookie Drinks, Doughnuts, and so much more! Plus, check your Dunkin account as you may have scored an offer for a FREE Drink every Wednesday for the rest of the year OR a $2 every day drink offer! This varies by account, but we’ve seen tons scoring it! Dec. Continue reading Dunkin’ Deals & Freebies | Free Dunkin Tote w/ 6+ Donuts Today Only at The Freebie Guy®.",
       "site": "thefreebieguy.com",
       "category": "Cadeau physique",
       "reward": "Inconnue",
@@ -18620,17 +18800,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-17T06:39:15.770Z",
+      "lastChecked": "2026-12-18T14:19:13.103Z",
       "source": "The Freebie Guy · flux public",
       "sources": [
         "The Freebie Guy · flux public"
       ],
-      "published": "Wed, 16 Dec 2026 16:40:32 +0000",
-      "observedText": "The Best Dunkin Deals & Freebies! Dunkin’ is officially sleighing the season with a whole new holiday menu featuring Sugar Cookie Drinks, Doughnuts, and so much more! Plus, check your Dunkin account as you may have scored an offer for a FREE Drink every Wednesday for the rest of the year OR a $2 every day drink offer! This varies by account, but we’ve seen tons scoring it! Dec. Continue reading Dunkin’ Deals & Freebies | Free Coffee Every Wednesday, $2 Drinks + Free Tote on 12/18! at The Freebie Guy®.",
+      "published": "Fri, 18 Dec 2026 12:20:32 +0000",
+      "observedText": "The Best Dunkin Deals & Freebies! Dunkin’ is officially sleighing the season with a whole new holiday menu featuring Sugar Cookie Drinks, Doughnuts, and so much more! Plus, check your Dunkin account as you may have scored an offer for a FREE Drink every Wednesday for the rest of the year OR a $2 every day drink offer! This varies by account, but we’ve seen tons scoring it! Dec. Continue reading Dunkin’ Deals & Freebies | Free Dunkin Tote w/ 6+ Donuts Today Only at The Freebie Guy®.",
       "id": 7124694357049,
       "url": "https://thefreebieguy.com/best-dunkin-deals-freebies/",
       "created": "2026-11-10T15:45:40.497Z",
-      "updated": "2026-12-17T06:39:15.770Z",
+      "updated": "2026-12-18T14:19:13.103Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -20840,7 +21020,7 @@
     },
     {
       "title": "Score 500 Free Dell Rewards Points This Week!",
-      "description": "If you collect Dell Rewards points, I have a hot new offer for you! Right now, you can head over to the Alienware Arena website and sign in. As soon as you do, the offer for a weekly reward of 200 points will pop up, where you can claim them. Grab them while you can, because these points can be redeemed on the Dell Rewards website to score free or reduced-price items! The December 10, 2026 drop is for 500 points, rather than the normal 200!! Continue reading Score 500 Free Dell Rewards Points This Week! at The Freebie Guy®.",
+      "description": "If you collect Dell Rewards points, I have a hot new offer for you! Right now, you can head over to the Alienware Arena website and sign in. As soon as you do, the offer for a weekly reward of 200 points will pop up, where you can claim them. Grab them while you can, because these points can be redeemed on the Dell Rewards website to score free or reduced-price items! The December 18, 2026 drop is for 500 points, rather than the normal 200!! Continue reading Score 500 Free Dell Rewards Points This Week! at The Freebie Guy®.",
       "site": "thefreebieguy.com",
       "category": "Cadeau physique",
       "reward": "Inconnue",
@@ -20870,17 +21050,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-11T01:26:09.850Z",
+      "lastChecked": "2026-12-18T14:19:13.043Z",
       "source": "The Freebie Guy · flux public",
       "sources": [
         "The Freebie Guy · flux public"
       ],
-      "published": "Fri, 11 Dec 2026 00:20:06 +0000",
-      "observedText": "If you collect Dell Rewards points, I have a hot new offer for you! Right now, you can head over to the Alienware Arena website and sign in. As soon as you do, the offer for a weekly reward of 200 points will pop up, where you can claim them. Grab them while you can, because these points can be redeemed on the Dell Rewards website to score free or reduced-price items! The December 10, 2026 drop is for 500 points, rather than the normal 200!! Continue reading Score 500 Free Dell Rewards Points This Week! at The Freebie Guy®.",
+      "published": "Fri, 18 Dec 2026 12:44:06 +0000",
+      "observedText": "If you collect Dell Rewards points, I have a hot new offer for you! Right now, you can head over to the Alienware Arena website and sign in. As soon as you do, the offer for a weekly reward of 200 points will pop up, where you can claim them. Grab them while you can, because these points can be redeemed on the Dell Rewards website to score free or reduced-price items! The December 18, 2026 drop is for 500 points, rather than the normal 200!! Continue reading Score 500 Free Dell Rewards Points This Week! at The Freebie Guy®.",
       "id": 201152203747581,
       "url": "https://thefreebieguy.com/free-dell-rewards/",
       "created": "2026-11-06T17:24:16.186Z",
-      "updated": "2026-12-11T01:26:09.850Z",
+      "updated": "2026-12-18T14:19:13.043Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -21680,17 +21860,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-14T22:18:22.210Z",
+      "lastChecked": "2026-12-18T14:19:13.081Z",
       "source": "The Freebie Guy · flux public",
       "sources": [
         "The Freebie Guy · flux public"
       ],
-      "published": "Mon, 14 Dec 2026 20:10:41 +0000",
+      "published": "Fri, 18 Dec 2026 12:28:41 +0000",
       "observedText": "Current Panera Bread Deals & Ways to Save On 12/18/26 only, the first 4 customers that make an in-cafe purchase at the cashier of $25+ (excl. taxes/rewards/discounts and Sip Club redemptions) at participating US cafes will receive 1 free Snowman Cup. All other orders excluded. Limit 1/person. While supplies last. Restr. apply. Looking for Panera Bread deals? Whether you’re grabbing lunch, coffee, or a bakery treat, there are several ways to save at Panera Bread throughout the year. Continue reading Panera Bread Deals | Free Snowman Cup w/ $25+ In-Cafe Purchase on 12/18! at The Freebie Guy®.",
       "id": 18244138752630,
       "url": "https://thefreebieguy.com/panera-bread-deal-freebies/",
       "created": "2026-11-05T16:44:35.694Z",
-      "updated": "2026-12-14T22:18:22.210Z",
+      "updated": "2026-12-18T14:19:13.081Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -22504,8 +22684,8 @@
       "sourceRegion": "Canada"
     },
     {
-      "title": "2 FREE Retro Prints + $1.00 Gift Tags & More Photo Deals at Walgreens!",
-      "description": "Winter is known for warm nights at home, and it’s the perfect excuse to whip out your camera and snap memories that will last a lifetime! To make those memories even more permanent, Walgreens has amazing offers on photo prints and custom photo gifts! Through December 15, score 2 free retro photo prints with code RAD2 at checkout. You can even choose free in-store pickup to skip the shipping charge. Want to make some custom gift tags this year? Continue reading 2 FREE Retro Prints + $1.00 Gift Tags & More Photo Deals at Walgreens! at The Freebie Guy®.",
+      "title": "5 FREE 4×6 Prints + $1.00 Gift Tags & More Photo Deals at Walgreens!",
+      "description": "Winter is known for warm nights at home, and it’s the perfect excuse to whip out your camera and snap memories that will last a lifetime! To make those memories even more permanent, Walgreens has amazing offers on photo prints and custom photo gifts! Through December 17, score 5 free 4×6 photo prints with code GET5 at checkout. You can even choose free in-store pickup to skip the shipping charge. Want to make some custom gift tags this year? Continue reading 5 FREE 4×6 Prints + $1.00 Gift Tags & More Photo Deals at Walgreens! at The Freebie Guy®.",
       "site": "thefreebieguy.com",
       "category": "Cadeau physique",
       "reward": "Inconnue",
@@ -22535,17 +22715,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-15T16:06:18.280Z",
+      "lastChecked": "2026-12-18T14:19:13.035Z",
       "source": "The Freebie Guy · flux public",
       "sources": [
         "The Freebie Guy · flux public"
       ],
-      "published": "Tue, 15 Dec 2026 12:43:10 +0000",
-      "observedText": "Winter is known for warm nights at home, and it’s the perfect excuse to whip out your camera and snap memories that will last a lifetime! To make those memories even more permanent, Walgreens has amazing offers on photo prints and custom photo gifts! Through December 15, score 2 free retro photo prints with code RAD2 at checkout. You can even choose free in-store pickup to skip the shipping charge. Want to make some custom gift tags this year? Continue reading 2 FREE Retro Prints + $1.00 Gift Tags & More Photo Deals at Walgreens! at The Freebie Guy®.",
+      "published": "Fri, 18 Dec 2026 13:17:10 +0000",
+      "observedText": "Winter is known for warm nights at home, and it’s the perfect excuse to whip out your camera and snap memories that will last a lifetime! To make those memories even more permanent, Walgreens has amazing offers on photo prints and custom photo gifts! Through December 17, score 5 free 4×6 photo prints with code GET5 at checkout. You can even choose free in-store pickup to skip the shipping charge. Want to make some custom gift tags this year? Continue reading 5 FREE 4×6 Prints + $1.00 Gift Tags & More Photo Deals at Walgreens! at The Freebie Guy®.",
       "id": 174279237631562,
       "url": "https://thefreebieguy.com/walgreens-free-photo-deals-coupons/",
       "created": "2026-11-04T14:54:34.590Z",
-      "updated": "2026-12-15T16:06:18.280Z",
+      "updated": "2026-12-18T14:19:13.035Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -22580,7 +22760,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:39.223Z",
+      "lastChecked": "2026-12-18T14:19:15.159Z",
       "source": "Freebies Canada · Canada",
       "sources": [
         "Freebies Canada · Canada"
@@ -22590,7 +22770,7 @@
       "id": 272381917817506,
       "url": "https://freebiescanada.ca/free-cone-day-ben-jerrys/",
       "created": "2026-11-04T06:48:29.230Z",
-      "updated": "2026-12-18T07:23:39.223Z",
+      "updated": "2026-12-18T14:19:15.159Z",
       "sourceRegion": "Canada"
     },
     {
@@ -22625,7 +22805,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.854Z",
+      "lastChecked": "2026-12-18T14:19:16.417Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -22635,7 +22815,7 @@
       "id": 212595517809440,
       "url": "https://www.canadafreebies.ca/free-fuze-iced-tea/",
       "created": "2026-11-04T06:41:20.571Z",
-      "updated": "2026-12-18T07:23:40.854Z",
+      "updated": "2026-12-18T14:19:16.417Z",
       "sourceRegion": "Canada"
     },
     {
@@ -22670,7 +22850,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.855Z",
+      "lastChecked": "2026-12-18T14:19:16.418Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -22680,7 +22860,7 @@
       "id": 28378982188240,
       "url": "https://www.canadafreebies.ca/free-old-el-paso-taco-holder-from-general-mills/",
       "created": "2026-11-04T06:41:20.571Z",
-      "updated": "2026-12-18T07:23:40.855Z",
+      "updated": "2026-12-18T14:19:16.418Z",
       "sourceRegion": "Canada"
     },
     {
@@ -22715,7 +22895,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.855Z",
+      "lastChecked": "2026-12-18T14:19:16.418Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -22725,7 +22905,7 @@
       "id": 164020835523374,
       "url": "https://www.canadafreebies.ca/free-nutree-hair-mask-sample/",
       "created": "2026-11-04T06:41:20.571Z",
-      "updated": "2026-12-18T07:23:40.855Z",
+      "updated": "2026-12-18T14:19:16.418Z",
       "sourceRegion": "Canada"
     },
     {
@@ -22760,7 +22940,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.853Z",
+      "lastChecked": "2026-12-18T14:19:16.414Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -22770,7 +22950,7 @@
       "id": 254610498483472,
       "url": "https://www.canadafreebies.ca/free-temptations-lickable-spoons/",
       "created": "2026-11-04T06:41:20.570Z",
-      "updated": "2026-12-18T07:23:40.853Z",
+      "updated": "2026-12-18T14:19:16.414Z",
       "sourceRegion": "Canada"
     },
     {
@@ -22805,7 +22985,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.854Z",
+      "lastChecked": "2026-12-18T14:19:16.416Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -22815,7 +22995,7 @@
       "id": 100992549470432,
       "url": "https://www.canadafreebies.ca/free-olay-retinol24-samples/",
       "created": "2026-11-04T06:41:20.570Z",
-      "updated": "2026-12-18T07:23:40.854Z",
+      "updated": "2026-12-18T14:19:16.416Z",
       "sourceRegion": "Canada"
     },
     {
@@ -22850,7 +23030,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.852Z",
+      "lastChecked": "2026-12-18T14:19:16.412Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -22860,7 +23040,7 @@
       "id": 255812611362247,
       "url": "https://www.canadafreebies.ca/free-gucci-flora-gorgeous-gardenia-intense-eau-de-parfum-sample/",
       "created": "2026-11-04T06:41:20.569Z",
-      "updated": "2026-12-18T07:23:40.852Z",
+      "updated": "2026-12-18T14:19:16.412Z",
       "sourceRegion": "Canada"
     },
     {
@@ -22895,7 +23075,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.852Z",
+      "lastChecked": "2026-12-18T14:19:16.412Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -22905,7 +23085,7 @@
       "id": 273222762260707,
       "url": "https://www.canadafreebies.ca/free-whiskas-pouches-samples/",
       "created": "2026-11-04T06:41:20.569Z",
-      "updated": "2026-12-18T07:23:40.852Z",
+      "updated": "2026-12-18T14:19:16.413Z",
       "sourceRegion": "Canada"
     },
     {
@@ -22940,7 +23120,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.853Z",
+      "lastChecked": "2026-12-18T14:19:16.414Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -22950,7 +23130,7 @@
       "id": 239561813409390,
       "url": "https://www.canadafreebies.ca/free-pedigree-choice-cuts-in-gravy-pouches/",
       "created": "2026-11-04T06:41:20.569Z",
-      "updated": "2026-12-18T07:23:40.853Z",
+      "updated": "2026-12-18T14:19:16.414Z",
       "sourceRegion": "Canada"
     },
     {
@@ -22985,7 +23165,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.851Z",
+      "lastChecked": "2026-12-18T14:19:16.410Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -22995,7 +23175,7 @@
       "id": 257359274216556,
       "url": "https://www.canadafreebies.ca/free-canadian-wildlife-federation-wildlife-calendar/",
       "created": "2026-11-04T06:41:20.568Z",
-      "updated": "2026-12-18T07:23:40.851Z",
+      "updated": "2026-12-18T14:19:16.410Z",
       "sourceRegion": "Canada"
     },
     {
@@ -23030,7 +23210,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.843Z",
+      "lastChecked": "2026-12-18T14:19:16.409Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -23040,7 +23220,7 @@
       "id": 11782426351677,
       "url": "https://www.canadafreebies.ca/free-biosteel-hydration-mix-sample-pack/",
       "created": "2026-11-04T06:41:20.567Z",
-      "updated": "2026-12-18T07:23:40.843Z",
+      "updated": "2026-12-18T14:19:16.409Z",
       "sourceRegion": "Canada"
     },
     {
@@ -23075,7 +23255,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.832Z",
+      "lastChecked": "2026-12-18T14:19:15.857Z",
       "source": "Échantillons Québec · Québec",
       "sources": [
         "Échantillons Québec · Québec"
@@ -23085,7 +23265,7 @@
       "id": 116434649502922,
       "url": "https://www.echantillonsquebec.com/echantillons-gratuits/nourriture-et-boissons/echantillons-de-produits-knorr-4/",
       "created": "2026-11-04T06:41:20.262Z",
-      "updated": "2026-12-18T07:23:40.832Z",
+      "updated": "2026-12-18T14:19:15.857Z",
       "sourceRegion": "Canada"
     },
     {
@@ -23120,7 +23300,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.834Z",
+      "lastChecked": "2026-12-18T14:19:15.859Z",
       "source": "Échantillons Québec · Québec",
       "sources": [
         "Échantillons Québec · Québec"
@@ -23130,7 +23310,7 @@
       "id": 190941278975864,
       "url": "https://www.echantillonsquebec.com/echantillons-gratuits/echantillons-gratuits-produits-de-beaute/reclamez-les-echantillons-biore/",
       "created": "2026-11-04T06:41:20.262Z",
-      "updated": "2026-12-18T07:23:40.834Z",
+      "updated": "2026-12-18T14:19:15.859Z",
       "sourceRegion": "Canada"
     },
     {
@@ -23165,7 +23345,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.830Z",
+      "lastChecked": "2026-12-18T14:19:15.854Z",
       "source": "Échantillons Québec · Québec",
       "sources": [
         "Échantillons Québec · Québec"
@@ -23175,7 +23355,7 @@
       "id": 78181807430893,
       "url": "https://www.echantillonsquebec.com/echantillons-gratuits/echantillons-gratuits-produits-de-beaute/reclamez-vos-echantillons-crest-2/",
       "created": "2026-11-04T06:41:20.261Z",
-      "updated": "2026-12-18T07:23:40.830Z",
+      "updated": "2026-12-18T14:19:15.854Z",
       "sourceRegion": "Canada"
     },
     {
@@ -23210,7 +23390,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.831Z",
+      "lastChecked": "2026-12-18T14:19:15.855Z",
       "source": "Échantillons Québec · Québec",
       "sources": [
         "Échantillons Québec · Québec"
@@ -23220,7 +23400,7 @@
       "id": 170552023940714,
       "url": "https://www.echantillonsquebec.com/echantillons-gratuits/nourriture-et-boissons/echantillons-de-produits-old-el-paso-5/",
       "created": "2026-11-04T06:41:20.261Z",
-      "updated": "2026-12-18T07:23:40.831Z",
+      "updated": "2026-12-18T14:19:15.855Z",
       "sourceRegion": "Canada"
     },
     {
@@ -23255,7 +23435,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.829Z",
+      "lastChecked": "2026-12-18T14:19:15.851Z",
       "source": "Échantillons Québec · Québec",
       "sources": [
         "Échantillons Québec · Québec"
@@ -23265,7 +23445,7 @@
       "id": 112489131829013,
       "url": "https://www.echantillonsquebec.com/echantillons-gratuits/echantillons-gratuits-produits-de-beaute/recevez-gratuitement-vos-serviettes-always-infinity-8/",
       "created": "2026-11-04T06:41:20.260Z",
-      "updated": "2026-12-18T07:23:40.829Z",
+      "updated": "2026-12-18T14:19:15.851Z",
       "sourceRegion": "Canada"
     },
     {
@@ -23300,7 +23480,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:40.827Z",
+      "lastChecked": "2026-12-18T14:19:15.847Z",
       "source": "Échantillons Québec · Québec",
       "sources": [
         "Échantillons Québec · Québec"
@@ -23310,7 +23490,7 @@
       "id": 62699407861374,
       "url": "https://www.echantillonsquebec.com/echantillons-gratuits/maison-et-jardin/reclamez-vos-echantillons-spongetowels-9/",
       "created": "2026-11-04T06:41:20.257Z",
-      "updated": "2026-12-18T07:23:40.827Z",
+      "updated": "2026-12-18T14:19:15.847Z",
       "sourceRegion": "Canada"
     },
     {
@@ -23480,7 +23660,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:39.939Z",
+      "lastChecked": "2026-12-18T14:19:14.505Z",
       "source": "Simply Frugal · Canada",
       "sources": [
         "Simply Frugal · Canada"
@@ -23490,7 +23670,7 @@
       "id": 2051060243988,
       "url": "https://www.simplyfrugal.ca/16-ways-to-treat-yourself-for-free/",
       "created": "2026-11-04T06:41:18.892Z",
-      "updated": "2026-12-18T07:23:39.939Z",
+      "updated": "2026-12-18T14:19:14.505Z",
       "sourceRegion": "Canada"
     },
     {
@@ -23525,7 +23705,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:39.934Z",
+      "lastChecked": "2026-12-18T14:19:14.498Z",
       "source": "Simply Frugal · Canada",
       "sources": [
         "Simply Frugal · Canada"
@@ -23535,7 +23715,7 @@
       "id": 17264126681628,
       "url": "https://www.simplyfrugal.ca/fall-bucket-list-for-frugal-people/",
       "created": "2026-11-04T06:41:18.888Z",
-      "updated": "2026-12-18T07:23:39.934Z",
+      "updated": "2026-12-18T14:19:14.498Z",
       "sourceRegion": "Canada"
     },
     {
@@ -23660,7 +23840,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:39.221Z",
+      "lastChecked": "2026-12-18T14:19:15.155Z",
       "source": "Freebies Canada · Canada",
       "sources": [
         "Freebies Canada · Canada"
@@ -23670,7 +23850,7 @@
       "id": 59190330326487,
       "url": "https://freebiescanada.ca/free-cerave-sample-pack/",
       "created": "2026-11-04T06:41:17.534Z",
-      "updated": "2026-12-18T07:23:39.221Z",
+      "updated": "2026-12-18T14:19:15.155Z",
       "sourceRegion": "Canada"
     },
     {
@@ -23705,7 +23885,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:39.218Z",
+      "lastChecked": "2026-12-18T14:19:15.152Z",
       "source": "Freebies Canada · Canada",
       "sources": [
         "Freebies Canada · Canada"
@@ -23715,7 +23895,7 @@
       "id": 235615923814417,
       "url": "https://freebiescanada.ca/canadian-wildlife-calendar/",
       "created": "2026-11-04T06:41:17.531Z",
-      "updated": "2026-12-18T07:23:39.218Z",
+      "updated": "2026-12-18T14:19:15.152Z",
       "sourceRegion": "Canada"
     },
     {
@@ -23930,7 +24110,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-18T07:23:38.236Z",
+      "lastChecked": "2026-12-18T14:19:13.857Z",
       "source": "Canadian Free Stuff · Canada",
       "sources": [
         "Canadian Free Stuff · Canada"
@@ -23940,7 +24120,7 @@
       "id": 217622544240117,
       "url": "https://www.canadianfreestuff.com/butterly-canada/",
       "created": "2026-11-04T06:41:16.839Z",
-      "updated": "2026-12-18T07:23:38.236Z",
+      "updated": "2026-12-18T14:19:13.857Z",
       "sourceRegion": "Canada"
     },
     {
