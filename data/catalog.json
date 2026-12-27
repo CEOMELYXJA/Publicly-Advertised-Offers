@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T22:55:26.653Z",
+  "generatedAt": "2026-12-27T02:26:14.220Z",
   "sources": [
     {
       "id": 1,
       "url": "https://thefreebieguy.com/feed/",
       "name": "The Freebie Guy · flux public",
       "status": "Accessible · 30 éléments",
-      "checked": "2026-12-26T22:55:21.412Z",
+      "checked": "2026-12-27T02:26:09.462Z",
       "enabled": 1,
       "scope": "International"
     },
@@ -15,7 +15,7 @@
       "url": "https://www.heyitsfree.net/feed/",
       "name": "Hey, It’s Free · flux public",
       "status": "Inaccessible : Analyse interdite par robots.txt",
-      "checked": "2026-12-26T22:55:20.770Z",
+      "checked": "2026-12-27T02:26:09.310Z",
       "enabled": 1,
       "scope": "International"
     },
@@ -24,7 +24,7 @@
       "url": "https://gg.deals/news/freebies/feed/",
       "name": "GG.deals · jeux gratuits",
       "status": "Accessible · 24 éléments",
-      "checked": "2026-12-26T22:55:21.616Z",
+      "checked": "2026-12-27T02:26:10.178Z",
       "enabled": 1,
       "scope": "International"
     },
@@ -33,7 +33,7 @@
       "url": "https://news.google.com/rss/search?q=free+samples+no+purchase&hl=en-CA&gl=CA&ceid=CA:en",
       "name": "Google Actualités · échantillons",
       "status": "Inaccessible : Analyse interdite par robots.txt",
-      "checked": "2026-12-26T22:55:20.843Z",
+      "checked": "2026-12-27T02:26:09.366Z",
       "enabled": 1,
       "scope": "International"
     },
@@ -42,7 +42,7 @@
       "url": "https://news.google.com/rss/search?q=offre+gratuite+sans+achat&hl=fr-CA&gl=CA&ceid=CA:fr",
       "name": "Google Actualités · offres gratuites",
       "status": "Inaccessible : Analyse interdite par robots.txt",
-      "checked": "2026-12-26T22:55:20.855Z",
+      "checked": "2026-12-27T02:26:09.376Z",
       "enabled": 1,
       "scope": "International"
     },
@@ -51,7 +51,7 @@
       "url": "https://www.canadianfreestuff.com/feed/",
       "name": "Canadian Free Stuff · Canada",
       "status": "Accessible · 20 éléments",
-      "checked": "2026-12-26T22:55:21.544Z",
+      "checked": "2026-12-27T02:26:09.578Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -60,7 +60,7 @@
       "url": "https://www.savealoonie.com/feed/",
       "name": "SaveaLoonie · Canada",
       "status": "Accessible · 30 éléments",
-      "checked": "2026-12-26T22:55:22.231Z",
+      "checked": "2026-12-27T02:26:10.935Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -69,7 +69,7 @@
       "url": "https://smartcanucks.ca/feed/",
       "name": "SmartCanucks · Canada",
       "status": "Accessible · 20 éléments",
-      "checked": "2026-12-26T22:55:21.871Z",
+      "checked": "2026-12-27T02:26:09.800Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -78,7 +78,7 @@
       "url": "https://www.canadiansavers.ca/feed/",
       "name": "Canadian Savers · Canada",
       "status": "Inaccessible : Analyse interdite par robots.txt",
-      "checked": "2026-12-26T22:55:21.724Z",
+      "checked": "2026-12-27T02:26:10.944Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -87,7 +87,7 @@
       "url": "https://freebiescanada.ca/feed/",
       "name": "Freebies Canada · Canada",
       "status": "Accessible · 10 éléments",
-      "checked": "2026-12-26T22:55:22.276Z",
+      "checked": "2026-12-27T02:26:12.032Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -96,7 +96,7 @@
       "url": "https://www.simplyfrugal.ca/feed/",
       "name": "Simply Frugal · Canada",
       "status": "Accessible · 30 éléments",
-      "checked": "2026-12-26T22:55:23.194Z",
+      "checked": "2026-12-27T02:26:12.176Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -105,7 +105,7 @@
       "url": "https://canadafreebies.ca/feed/",
       "name": "Canada Freebies · Canada",
       "status": "Accessible · 10 éléments",
-      "checked": "2026-12-26T22:55:25.977Z",
+      "checked": "2026-12-27T02:26:14.106Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -114,7 +114,7 @@
       "url": "https://tonsite.ca/feed/",
       "name": "Tonsite · Québec",
       "status": "Accessible · 2 éléments",
-      "checked": "2026-12-26T22:55:22.534Z",
+      "checked": "2026-12-27T02:26:12.349Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -123,7 +123,7 @@
       "url": "https://www.echantillonsquebec.com/feed/",
       "name": "Échantillons Québec · Québec",
       "status": "Accessible · 10 éléments",
-      "checked": "2026-12-26T22:55:24.277Z",
+      "checked": "2026-12-27T02:26:13.514Z",
       "enabled": 1,
       "scope": "Canada"
     },
@@ -132,7 +132,7 @@
       "url": "https://www.quebec-gratuit.com/feed/",
       "name": "Québec Gratuit · Québec",
       "status": "Accessible · 10 éléments",
-      "checked": "2026-12-26T22:55:25.099Z",
+      "checked": "2026-12-27T02:26:13.669Z",
       "enabled": 1,
       "scope": "Canada"
     }
@@ -170,7 +170,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.593Z",
+      "lastChecked": "2026-12-27T02:26:09.812Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -180,7 +180,7 @@
       "id": 176510590352187,
       "url": "https://gg.deals/freebie/epics-eleventh-mystery-freebie-december-26-is-an-intense-rhythm-experience/",
       "created": "2026-12-26T19:22:16.900Z",
-      "updated": "2026-12-26T22:55:21.593Z",
+      "updated": "2026-12-27T02:26:09.812Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -215,7 +215,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.591Z",
+      "lastChecked": "2026-12-27T02:26:09.806Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -225,7 +225,7 @@
       "id": 232329900508615,
       "url": "https://gg.deals/freebie/surprise-epic-games-store-has-two-more-freebies-to-claim/",
       "created": "2026-12-26T19:22:16.899Z",
-      "updated": "2026-12-26T22:55:21.591Z",
+      "updated": "2026-12-27T02:26:09.806Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -260,7 +260,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.528Z",
+      "lastChecked": "2026-12-27T02:26:09.560Z",
       "source": "Canadian Free Stuff · Canada",
       "sources": [
         "Canadian Free Stuff · Canada"
@@ -270,7 +270,7 @@
       "id": 143859421211684,
       "url": "https://www.canadianfreestuff.com/aosom-discount-code-canada/",
       "created": "2026-12-26T19:22:16.612Z",
-      "updated": "2026-12-26T22:55:21.528Z",
+      "updated": "2026-12-27T02:26:09.560Z",
       "sourceRegion": "Canada"
     },
     {
@@ -305,7 +305,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.594Z",
+      "lastChecked": "2026-12-27T02:26:09.824Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -315,7 +315,7 @@
       "id": 169758322801470,
       "url": "https://gg.deals/freebie/new-free-games-this-weekend-december-26-27-2026-your-comprehensive-roundup/",
       "created": "2026-12-26T14:54:30.101Z",
-      "updated": "2026-12-26T22:55:21.594Z",
+      "updated": "2026-12-27T02:26:09.825Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -395,7 +395,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.595Z",
+      "lastChecked": "2026-12-27T02:26:09.829Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -405,7 +405,7 @@
       "id": 249078608327307,
       "url": "https://gg.deals/freebie/the-latest-gog-winter-sale-2026-free-game-is-now-available-to-claim/",
       "created": "2026-12-25T21:44:07.398Z",
-      "updated": "2026-12-26T22:55:21.595Z",
+      "updated": "2026-12-27T02:26:09.829Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -530,7 +530,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.596Z",
+      "lastChecked": "2026-12-27T02:26:09.840Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -540,7 +540,7 @@
       "id": 66491250849733,
       "url": "https://gg.deals/freebie/epics-tenth-mystery-freebie-december-25-is-finally-a-game-from-a-major-publisher/",
       "created": "2026-12-25T16:49:19.226Z",
-      "updated": "2026-12-26T22:55:21.596Z",
+      "updated": "2026-12-27T02:26:09.840Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -575,7 +575,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.096Z",
+      "lastChecked": "2026-12-27T02:26:13.665Z",
       "source": "Québec Gratuit · Québec",
       "sources": [
         "Québec Gratuit · Québec"
@@ -585,7 +585,7 @@
       "id": 129726192266091,
       "url": "https://www.quebec-gratuit.com/concours-proxi-gagnez-machine-cafe-keurig/",
       "created": "2026-12-25T09:30:58.014Z",
-      "updated": "2026-12-26T22:55:25.096Z",
+      "updated": "2026-12-27T02:26:13.665Z",
       "sourceRegion": "Canada"
     },
     {
@@ -620,7 +620,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.096Z",
+      "lastChecked": "2026-12-27T02:26:13.665Z",
       "source": "Québec Gratuit · Québec",
       "sources": [
         "Québec Gratuit · Québec"
@@ -630,7 +630,7 @@
       "id": 85652007872299,
       "url": "https://www.quebec-gratuit.com/testez-gratuitement-sauce-beurre-tasty-bistro/",
       "created": "2026-12-25T09:30:58.014Z",
-      "updated": "2026-12-26T22:55:25.096Z",
+      "updated": "2026-12-27T02:26:13.665Z",
       "sourceRegion": "Canada"
     },
     {
@@ -665,7 +665,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.095Z",
+      "lastChecked": "2026-12-27T02:26:13.664Z",
       "source": "Québec Gratuit · Québec",
       "sources": [
         "Québec Gratuit · Québec"
@@ -675,7 +675,7 @@
       "id": 275247745159841,
       "url": "https://www.quebec-gratuit.com/concours-en-direct-du-jour-de-lan-2026-voyage-mexique/",
       "created": "2026-12-25T09:30:58.013Z",
-      "updated": "2026-12-26T22:55:25.096Z",
+      "updated": "2026-12-27T02:26:13.664Z",
       "sourceRegion": "Canada"
     },
     {
@@ -710,7 +710,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.095Z",
+      "lastChecked": "2026-12-27T02:26:13.663Z",
       "source": "Québec Gratuit · Québec",
       "sources": [
         "Québec Gratuit · Québec"
@@ -720,7 +720,7 @@
       "id": 114169592359228,
       "url": "https://www.quebec-gratuit.com/concours-similac-carte-cadeau-5000-dollars/",
       "created": "2026-12-25T09:30:58.012Z",
-      "updated": "2026-12-26T22:55:25.095Z",
+      "updated": "2026-12-27T02:26:13.663Z",
       "sourceRegion": "Canada"
     },
     {
@@ -755,7 +755,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.093Z",
+      "lastChecked": "2026-12-27T02:26:13.663Z",
       "source": "Québec Gratuit · Québec",
       "sources": [
         "Québec Gratuit · Québec"
@@ -765,7 +765,7 @@
       "id": 234735161855456,
       "url": "https://www.quebec-gratuit.com/concours-aero-lphf-experience-vip-5000/",
       "created": "2026-12-25T09:30:58.011Z",
-      "updated": "2026-12-26T22:55:25.093Z",
+      "updated": "2026-12-27T02:26:13.663Z",
       "sourceRegion": "Canada"
     },
     {
@@ -800,7 +800,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.092Z",
+      "lastChecked": "2026-12-27T02:26:13.658Z",
       "source": "Québec Gratuit · Québec",
       "sources": [
         "Québec Gratuit · Québec"
@@ -810,7 +810,7 @@
       "id": 83025482305663,
       "url": "https://www.quebec-gratuit.com/concours-air-transat-cf-montreal-voyage-malaga/",
       "created": "2026-12-25T09:30:58.008Z",
-      "updated": "2026-12-26T22:55:25.092Z",
+      "updated": "2026-12-27T02:26:13.658Z",
       "sourceRegion": "Canada"
     },
     {
@@ -845,7 +845,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.090Z",
+      "lastChecked": "2026-12-27T02:26:13.656Z",
       "source": "Québec Gratuit · Québec",
       "sources": [
         "Québec Gratuit · Québec"
@@ -855,7 +855,7 @@
       "id": 69425951453133,
       "url": "https://www.quebec-gratuit.com/trousse-echantillons-mariage-gratuite-vistaprint/",
       "created": "2026-12-25T09:30:58.007Z",
-      "updated": "2026-12-26T22:55:25.090Z",
+      "updated": "2026-12-27T02:26:13.656Z",
       "sourceRegion": "Canada"
     },
     {
@@ -935,7 +935,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.598Z",
+      "lastChecked": "2026-12-27T02:26:09.874Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -945,7 +945,7 @@
       "id": 152238766743577,
       "url": "https://gg.deals/freebie/epics-ninth-mystery-freebie-december-24-will-leave-you-seeing-stars/",
       "created": "2026-12-24T17:38:23.672Z",
-      "updated": "2026-12-26T22:55:21.598Z",
+      "updated": "2026-12-27T02:26:09.874Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -980,7 +980,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.597Z",
+      "lastChecked": "2026-12-27T02:26:09.850Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -990,7 +990,7 @@
       "id": 73156632001674,
       "url": "https://gg.deals/freebie/epics-mobile-freebies-return-with-a-comfy-cozy-community-sim-for-cat-lovers/",
       "created": "2026-12-24T17:38:23.580Z",
-      "updated": "2026-12-26T22:55:21.597Z",
+      "updated": "2026-12-27T02:26:09.850Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1160,7 +1160,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.603Z",
+      "lastChecked": "2026-12-27T02:26:09.950Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1170,7 +1170,7 @@
       "id": 44716693513223,
       "url": "https://gg.deals/freebie/free-hollow-knight-silksong-steelslayer-dlc-has-been-announced/",
       "created": "2026-12-23T18:38:29.865Z",
-      "updated": "2026-12-26T22:55:21.603Z",
+      "updated": "2026-12-27T02:26:09.950Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1205,7 +1205,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.602Z",
+      "lastChecked": "2026-12-27T02:26:09.944Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1215,7 +1215,7 @@
       "id": 45669847538942,
       "url": "https://gg.deals/freebie/grab-top-down-horde-shooter-cyberarena-free-on-steam-while-you-still-can/",
       "created": "2026-12-23T18:38:29.864Z",
-      "updated": "2026-12-26T22:55:21.602Z",
+      "updated": "2026-12-27T02:26:09.944Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1250,7 +1250,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.601Z",
+      "lastChecked": "2026-12-27T02:26:09.924Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1260,7 +1260,7 @@
       "id": 5562081625435,
       "url": "https://gg.deals/freebie/epics-eighth-mystery-freebie-december-23-brings-balatro-style-satisfaction-to-antique-shopkeeping/",
       "created": "2026-12-23T18:38:29.863Z",
-      "updated": "2026-12-26T22:55:21.601Z",
+      "updated": "2026-12-27T02:26:09.925Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1295,7 +1295,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.599Z",
+      "lastChecked": "2026-12-27T02:26:09.889Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1305,7 +1305,7 @@
       "id": 244547274625960,
       "url": "https://gg.deals/freebie/new-card-battler-the-gloaming-hands-first-dlc-pack-is-free-to-keep-on-steam-for-a-limited-time/",
       "created": "2026-12-23T18:38:29.862Z",
-      "updated": "2026-12-26T22:55:21.599Z",
+      "updated": "2026-12-27T02:26:09.889Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1340,7 +1340,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.600Z",
+      "lastChecked": "2026-12-27T02:26:09.908Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1350,7 +1350,7 @@
       "id": 65842727549803,
       "url": "https://gg.deals/freebie/lenovos-mystery-giveaway-revealed-free-prey-steam-keys-will-be-up-for-grabs-later-today/",
       "created": "2026-12-23T11:52:20.494Z",
-      "updated": "2026-12-26T22:55:21.600Z",
+      "updated": "2026-12-27T02:26:09.908Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1565,7 +1565,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.605Z",
+      "lastChecked": "2026-12-27T02:26:10.009Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1575,7 +1575,7 @@
       "id": 53860345758698,
       "url": "https://gg.deals/freebie/epics-7th-mystery-freebie-december-22-is-not-a-typo/",
       "created": "2026-12-22T19:11:21.453Z",
-      "updated": "2026-12-26T22:55:21.605Z",
+      "updated": "2026-12-27T02:26:10.009Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1610,7 +1610,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.604Z",
+      "lastChecked": "2026-12-27T02:26:09.963Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1620,7 +1620,7 @@
       "id": 178666873792614,
       "url": "https://gg.deals/freebie/gothic-iis-massive-chronicles-of-myrtana-archolos-mod-just-got-bigger-with-its-free-mod-of-the-decade-edition/",
       "created": "2026-12-22T19:11:21.452Z",
-      "updated": "2026-12-26T22:55:21.604Z",
+      "updated": "2026-12-27T02:26:09.963Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1790,7 +1790,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.607Z",
+      "lastChecked": "2026-12-27T02:26:10.042Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1800,7 +1800,7 @@
       "id": 139841228791112,
       "url": "https://gg.deals/freebie/claim-this-free-pragmata-dlc-and-unlock-four-new-outfits-for-hugh-and-diana/",
       "created": "2026-12-22T11:59:50.481Z",
-      "updated": "2026-12-26T22:55:21.607Z",
+      "updated": "2026-12-27T02:26:10.042Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -1835,7 +1835,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.609Z",
+      "lastChecked": "2026-12-27T02:26:10.073Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -1845,7 +1845,7 @@
       "id": 188710806805594,
       "url": "https://gg.deals/freebie/avatar-legends-the-fighting-game-tagah-character-pack-dlc-is-free-to-keep-for-a-limited-time/",
       "created": "2026-12-21T23:46:48.122Z",
-      "updated": "2026-12-26T22:55:21.609Z",
+      "updated": "2026-12-27T02:26:10.073Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -2105,7 +2105,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:22.209Z",
+      "lastChecked": "2026-12-27T02:26:10.787Z",
       "source": "SaveaLoonie · Canada",
       "sources": [
         "SaveaLoonie · Canada"
@@ -2115,7 +2115,7 @@
       "id": 262299391557178,
       "url": "https://www.savealoonie.com/food/dairy-queen-coupons/",
       "created": "2026-12-21T17:24:56.124Z",
-      "updated": "2026-12-26T22:55:22.209Z",
+      "updated": "2026-12-27T02:26:10.787Z",
       "sourceRegion": "Canada"
     },
     {
@@ -2150,7 +2150,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.611Z",
+      "lastChecked": "2026-12-27T02:26:10.106Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -2160,7 +2160,7 @@
       "id": 114692373113221,
       "url": "https://gg.deals/freebie/epics-sixth-mystery-freebie-december-21-has-surprisingly-high-reviews-for-a-mahjong-title/",
       "created": "2026-12-21T17:24:55.966Z",
-      "updated": "2026-12-26T22:55:21.611Z",
+      "updated": "2026-12-27T02:26:10.107Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -2195,7 +2195,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.606Z",
+      "lastChecked": "2026-12-27T02:26:10.026Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -2205,7 +2205,7 @@
       "id": 192092119293535,
       "url": "https://gg.deals/freebie/free-enshrouded-twitch-drops-december-2026/",
       "created": "2026-12-21T17:24:55.965Z",
-      "updated": "2026-12-26T22:55:21.606Z",
+      "updated": "2026-12-27T02:26:10.026Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -2240,7 +2240,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.610Z",
+      "lastChecked": "2026-12-27T02:26:10.089Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -2250,7 +2250,7 @@
       "id": 266526190500319,
       "url": "https://gg.deals/freebie/evoland-steam-key-for-free-lenovo-giveaway/",
       "created": "2026-12-21T17:24:55.964Z",
-      "updated": "2026-12-26T22:55:21.610Z",
+      "updated": "2026-12-27T02:26:10.089Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -2645,7 +2645,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.611Z",
+      "lastChecked": "2026-12-27T02:26:10.123Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -2655,7 +2655,7 @@
       "id": 135088632953990,
       "url": "https://gg.deals/freebie/epics-fifth-mystery-freebie-puts-a-twist-on-farming-sims/",
       "created": "2026-12-20T19:04:28.437Z",
-      "updated": "2026-12-26T22:55:21.611Z",
+      "updated": "2026-12-27T02:26:10.123Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -3005,7 +3005,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.613Z",
+      "lastChecked": "2026-12-27T02:26:10.134Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -3015,7 +3015,7 @@
       "id": 17075495732886,
       "url": "https://gg.deals/freebie/epics-fourth-mystery-freebie-is-a-highly-acclaimed-adventure-game/",
       "created": "2026-12-19T17:43:39.956Z",
-      "updated": "2026-12-26T22:55:21.613Z",
+      "updated": "2026-12-27T02:26:10.134Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -3050,7 +3050,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.614Z",
+      "lastChecked": "2026-12-27T02:26:10.147Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -3060,7 +3060,7 @@
       "id": 244080866393435,
       "url": "https://gg.deals/freebie/new-free-games-this-weekend-december-19-20-2026-your-comprehensive-roundup/",
       "created": "2026-12-19T13:14:27.429Z",
-      "updated": "2026-12-26T22:55:21.614Z",
+      "updated": "2026-12-27T02:26:10.147Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -3230,7 +3230,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.615Z",
+      "lastChecked": "2026-12-27T02:26:10.163Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -3240,7 +3240,7 @@
       "id": 130309240507698,
       "url": "https://gg.deals/freebie/call-of-duty-modern-warfare-4-free-trial-is-now-live-on-all-platforms/",
       "created": "2026-12-18T22:47:52.476Z",
-      "updated": "2026-12-26T22:55:21.615Z",
+      "updated": "2026-12-27T02:26:10.163Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -14165,7 +14165,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.608Z",
+      "lastChecked": "2026-12-27T02:26:10.062Z",
       "source": "GG.deals · jeux gratuits",
       "sources": [
         "GG.deals · jeux gratuits"
@@ -14175,7 +14175,7 @@
       "id": 63468980311862,
       "url": "https://gg.deals/freebie/the-sims-4-is-offering-13-dlcs-free-to-players-for-a-limited-time/",
       "created": "2026-11-27T20:15:05.241Z",
-      "updated": "2026-12-26T22:55:21.608Z",
+      "updated": "2026-12-27T02:26:10.062Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -19490,9 +19490,9 @@
     },
     {
       "title": "Make a Gnome Bookmark on January 9 for FREE at JCPenney",
-      "description": "Here is a great offer from JCPenney! Stop by on Saturday, January 9, 2027, between 11 am and noon, local time, and you can participate in their newest crafting event! In this event, you will get to make a cute gnome bookmark, and you’ll get to keep your craft when you’re done. In addition, kids also get an ID badge and lanyard, a new collector’s pin each month, and more! Offer valid while supplies last, and you can check for participating locations HERE ! Continue reading Make a Gnome Bookmark on January 9 for FREE at JCPenney at The Freebie Guy®.",
+      "description": "Looking for something fun and FREE to do with the kiddos? JCPenney hosts FREE Kids Zone crafting events every month! Kids get to make and take home a fun craft, and parents score a 10% off coupon to use while shopping! 🙌 Events take place from 11 AM to noon, local time, while supplies last. Upcoming FREE JCPenney Kids Zone Events Saturday, January 9, 2027 – Make a Gnome Bookmark Saturday, February 13, 2027 – Make a Ladybug Tic-Tac-Toe Board Plus, kids get an ID badge and lanyard, a new collector’s pin each month, and a FREE craft medallion after completing 6 crafts! Continue reading Make a Gnome Bookmark on January 9 for FREE at JCPenney at The Freebie Guy®.",
       "site": "thefreebieguy.com",
-      "category": "Cadeau physique",
+      "category": "Code promotionnel",
       "reward": "Inconnue",
       "code": "",
       "codeStatus": "À vérifier",
@@ -19520,17 +19520,17 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-17T06:39:15.775Z",
+      "lastChecked": "2026-12-27T02:26:09.427Z",
       "source": "The Freebie Guy · flux public",
       "sources": [
         "The Freebie Guy · flux public"
       ],
-      "published": "Wed, 16 Dec 2026 16:12:01 +0000",
-      "observedText": "Here is a great offer from JCPenney! Stop by on Saturday, January 9, 2027, between 11 am and noon, local time, and you can participate in their newest crafting event! In this event, you will get to make a cute gnome bookmark, and you’ll get to keep your craft when you’re done. In addition, kids also get an ID badge and lanyard, a new collector’s pin each month, and more! Offer valid while supplies last, and you can check for participating locations HERE ! Continue reading Make a Gnome Bookmark on January 9 for FREE at JCPenney at The Freebie Guy®.",
+      "published": "Sat, 26 Dec 2026 22:00:01 +0000",
+      "observedText": "Looking for something fun and FREE to do with the kiddos? JCPenney hosts FREE Kids Zone crafting events every month! Kids get to make and take home a fun craft, and parents score a 10% off coupon to use while shopping! 🙌 Events take place from 11 AM to noon, local time, while supplies last. Upcoming FREE JCPenney Kids Zone Events Saturday, January 9, 2027 – Make a Gnome Bookmark Saturday, February 13, 2027 – Make a Ladybug Tic-Tac-Toe Board Plus, kids get an ID badge and lanyard, a new collector’s pin each month, and a FREE craft medallion after completing 6 crafts! Continue reading Make a Gnome Bookmark on January 9 for FREE at JCPenney at The Freebie Guy®.",
       "id": 135403877670523,
       "url": "https://thefreebieguy.com/free-craft-event-at-jcpenney/",
       "created": "2026-11-16T20:32:56.539Z",
-      "updated": "2026-12-17T06:39:15.775Z",
+      "updated": "2026-12-27T02:26:09.427Z",
       "sourceRegion": "Inconnue"
     },
     {
@@ -20870,7 +20870,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:22.265Z",
+      "lastChecked": "2026-12-27T02:26:11.336Z",
       "source": "Freebies Canada · Canada",
       "sources": [
         "Freebies Canada · Canada"
@@ -20880,7 +20880,7 @@
       "id": 177123616008622,
       "url": "https://freebiescanada.ca/free-2027-telus-critter-calendar/",
       "created": "2026-11-12T03:45:01.390Z",
-      "updated": "2026-12-26T22:55:22.265Z",
+      "updated": "2026-12-27T02:26:11.336Z",
       "sourceRegion": "Canada"
     },
     {
@@ -24740,7 +24740,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.535Z",
+      "lastChecked": "2026-12-27T02:26:09.568Z",
       "source": "Canadian Free Stuff · Canada",
       "sources": [
         "Canadian Free Stuff · Canada"
@@ -24750,7 +24750,7 @@
       "id": 247251226818691,
       "url": "https://www.canadianfreestuff.com/pc-optimum-points-coupons/",
       "created": "2026-11-05T22:24:54.679Z",
-      "updated": "2026-12-26T22:55:21.535Z",
+      "updated": "2026-12-27T02:26:09.568Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26135,7 +26135,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:22.272Z",
+      "lastChecked": "2026-12-27T02:26:12.028Z",
       "source": "Freebies Canada · Canada",
       "sources": [
         "Freebies Canada · Canada"
@@ -26145,7 +26145,7 @@
       "id": 272381917817506,
       "url": "https://freebiescanada.ca/free-cone-day-ben-jerrys/",
       "created": "2026-11-04T06:48:29.230Z",
-      "updated": "2026-12-26T22:55:22.273Z",
+      "updated": "2026-12-27T02:26:12.028Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26180,7 +26180,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.976Z",
+      "lastChecked": "2026-12-27T02:26:14.104Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -26190,7 +26190,7 @@
       "id": 212595517809440,
       "url": "https://www.canadafreebies.ca/free-fuze-iced-tea/",
       "created": "2026-11-04T06:41:20.571Z",
-      "updated": "2026-12-26T22:55:25.976Z",
+      "updated": "2026-12-27T02:26:14.104Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26225,7 +26225,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.976Z",
+      "lastChecked": "2026-12-27T02:26:14.105Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -26235,7 +26235,7 @@
       "id": 28378982188240,
       "url": "https://www.canadafreebies.ca/free-old-el-paso-taco-holder-from-general-mills/",
       "created": "2026-11-04T06:41:20.571Z",
-      "updated": "2026-12-26T22:55:25.976Z",
+      "updated": "2026-12-27T02:26:14.105Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26270,7 +26270,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.977Z",
+      "lastChecked": "2026-12-27T02:26:14.106Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -26280,7 +26280,7 @@
       "id": 164020835523374,
       "url": "https://www.canadafreebies.ca/free-nutree-hair-mask-sample/",
       "created": "2026-11-04T06:41:20.571Z",
-      "updated": "2026-12-26T22:55:25.977Z",
+      "updated": "2026-12-27T02:26:14.106Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26315,7 +26315,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.975Z",
+      "lastChecked": "2026-12-27T02:26:14.103Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -26325,7 +26325,7 @@
       "id": 254610498483472,
       "url": "https://www.canadafreebies.ca/free-temptations-lickable-spoons/",
       "created": "2026-11-04T06:41:20.570Z",
-      "updated": "2026-12-26T22:55:25.975Z",
+      "updated": "2026-12-27T02:26:14.103Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26360,7 +26360,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.975Z",
+      "lastChecked": "2026-12-27T02:26:14.104Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -26370,7 +26370,7 @@
       "id": 100992549470432,
       "url": "https://www.canadafreebies.ca/free-olay-retinol24-samples/",
       "created": "2026-11-04T06:41:20.570Z",
-      "updated": "2026-12-26T22:55:25.975Z",
+      "updated": "2026-12-27T02:26:14.104Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26405,7 +26405,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.973Z",
+      "lastChecked": "2026-12-27T02:26:14.101Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -26415,7 +26415,7 @@
       "id": 255812611362247,
       "url": "https://www.canadafreebies.ca/free-gucci-flora-gorgeous-gardenia-intense-eau-de-parfum-sample/",
       "created": "2026-11-04T06:41:20.569Z",
-      "updated": "2026-12-26T22:55:25.973Z",
+      "updated": "2026-12-27T02:26:14.101Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26450,7 +26450,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.974Z",
+      "lastChecked": "2026-12-27T02:26:14.102Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -26460,7 +26460,7 @@
       "id": 273222762260707,
       "url": "https://www.canadafreebies.ca/free-whiskas-pouches-samples/",
       "created": "2026-11-04T06:41:20.569Z",
-      "updated": "2026-12-26T22:55:25.974Z",
+      "updated": "2026-12-27T02:26:14.102Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26495,7 +26495,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.974Z",
+      "lastChecked": "2026-12-27T02:26:14.103Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -26505,7 +26505,7 @@
       "id": 239561813409390,
       "url": "https://www.canadafreebies.ca/free-pedigree-choice-cuts-in-gravy-pouches/",
       "created": "2026-11-04T06:41:20.569Z",
-      "updated": "2026-12-26T22:55:25.974Z",
+      "updated": "2026-12-27T02:26:14.103Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26540,7 +26540,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.973Z",
+      "lastChecked": "2026-12-27T02:26:14.100Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -26550,7 +26550,7 @@
       "id": 257359274216556,
       "url": "https://www.canadafreebies.ca/free-canadian-wildlife-federation-wildlife-calendar/",
       "created": "2026-11-04T06:41:20.568Z",
-      "updated": "2026-12-26T22:55:25.973Z",
+      "updated": "2026-12-27T02:26:14.100Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26585,7 +26585,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:25.972Z",
+      "lastChecked": "2026-12-27T02:26:14.099Z",
       "source": "Canada Freebies · Canada",
       "sources": [
         "Canada Freebies · Canada"
@@ -26595,7 +26595,7 @@
       "id": 11782426351677,
       "url": "https://www.canadafreebies.ca/free-biosteel-hydration-mix-sample-pack/",
       "created": "2026-11-04T06:41:20.567Z",
-      "updated": "2026-12-26T22:55:25.972Z",
+      "updated": "2026-12-27T02:26:14.099Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26630,7 +26630,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:24.273Z",
+      "lastChecked": "2026-12-27T02:26:13.508Z",
       "source": "Échantillons Québec · Québec",
       "sources": [
         "Échantillons Québec · Québec"
@@ -26640,7 +26640,7 @@
       "id": 116434649502922,
       "url": "https://www.echantillonsquebec.com/echantillons-gratuits/nourriture-et-boissons/echantillons-de-produits-knorr-4/",
       "created": "2026-11-04T06:41:20.262Z",
-      "updated": "2026-12-26T22:55:24.273Z",
+      "updated": "2026-12-27T02:26:13.508Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26675,7 +26675,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:24.275Z",
+      "lastChecked": "2026-12-27T02:26:13.511Z",
       "source": "Échantillons Québec · Québec",
       "sources": [
         "Échantillons Québec · Québec"
@@ -26685,7 +26685,7 @@
       "id": 190941278975864,
       "url": "https://www.echantillonsquebec.com/echantillons-gratuits/echantillons-gratuits-produits-de-beaute/reclamez-les-echantillons-biore/",
       "created": "2026-11-04T06:41:20.262Z",
-      "updated": "2026-12-26T22:55:24.275Z",
+      "updated": "2026-12-27T02:26:13.511Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26720,7 +26720,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:24.270Z",
+      "lastChecked": "2026-12-27T02:26:13.505Z",
       "source": "Échantillons Québec · Québec",
       "sources": [
         "Échantillons Québec · Québec"
@@ -26730,7 +26730,7 @@
       "id": 78181807430893,
       "url": "https://www.echantillonsquebec.com/echantillons-gratuits/echantillons-gratuits-produits-de-beaute/reclamez-vos-echantillons-crest-2/",
       "created": "2026-11-04T06:41:20.261Z",
-      "updated": "2026-12-26T22:55:24.270Z",
+      "updated": "2026-12-27T02:26:13.505Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26765,7 +26765,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:24.271Z",
+      "lastChecked": "2026-12-27T02:26:13.507Z",
       "source": "Échantillons Québec · Québec",
       "sources": [
         "Échantillons Québec · Québec"
@@ -26775,7 +26775,7 @@
       "id": 170552023940714,
       "url": "https://www.echantillonsquebec.com/echantillons-gratuits/nourriture-et-boissons/echantillons-de-produits-old-el-paso-5/",
       "created": "2026-11-04T06:41:20.261Z",
-      "updated": "2026-12-26T22:55:24.271Z",
+      "updated": "2026-12-27T02:26:13.507Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26810,7 +26810,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:24.268Z",
+      "lastChecked": "2026-12-27T02:26:13.502Z",
       "source": "Échantillons Québec · Québec",
       "sources": [
         "Échantillons Québec · Québec"
@@ -26820,7 +26820,7 @@
       "id": 112489131829013,
       "url": "https://www.echantillonsquebec.com/echantillons-gratuits/echantillons-gratuits-produits-de-beaute/recevez-gratuitement-vos-serviettes-always-infinity-8/",
       "created": "2026-11-04T06:41:20.260Z",
-      "updated": "2026-12-26T22:55:24.268Z",
+      "updated": "2026-12-27T02:26:13.502Z",
       "sourceRegion": "Canada"
     },
     {
@@ -26855,7 +26855,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:24.266Z",
+      "lastChecked": "2026-12-27T02:26:13.499Z",
       "source": "Échantillons Québec · Québec",
       "sources": [
         "Échantillons Québec · Québec"
@@ -26865,7 +26865,7 @@
       "id": 62699407861374,
       "url": "https://www.echantillonsquebec.com/echantillons-gratuits/maison-et-jardin/reclamez-vos-echantillons-spongetowels-9/",
       "created": "2026-11-04T06:41:20.257Z",
-      "updated": "2026-12-26T22:55:24.266Z",
+      "updated": "2026-12-27T02:26:13.499Z",
       "sourceRegion": "Canada"
     },
     {
@@ -27080,7 +27080,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:23.190Z",
+      "lastChecked": "2026-12-27T02:26:12.172Z",
       "source": "Simply Frugal · Canada",
       "sources": [
         "Simply Frugal · Canada"
@@ -27090,7 +27090,7 @@
       "id": 17264126681628,
       "url": "https://www.simplyfrugal.ca/fall-bucket-list-for-frugal-people/",
       "created": "2026-11-04T06:41:18.888Z",
-      "updated": "2026-12-26T22:55:23.190Z",
+      "updated": "2026-12-27T02:26:12.172Z",
       "sourceRegion": "Canada"
     },
     {
@@ -27215,7 +27215,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:22.270Z",
+      "lastChecked": "2026-12-27T02:26:12.023Z",
       "source": "Freebies Canada · Canada",
       "sources": [
         "Freebies Canada · Canada"
@@ -27225,7 +27225,7 @@
       "id": 59190330326487,
       "url": "https://freebiescanada.ca/free-cerave-sample-pack/",
       "created": "2026-11-04T06:41:17.534Z",
-      "updated": "2026-12-26T22:55:22.270Z",
+      "updated": "2026-12-27T02:26:12.023Z",
       "sourceRegion": "Canada"
     },
     {
@@ -27260,7 +27260,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:22.266Z",
+      "lastChecked": "2026-12-27T02:26:11.604Z",
       "source": "Freebies Canada · Canada",
       "sources": [
         "Freebies Canada · Canada"
@@ -27270,7 +27270,7 @@
       "id": 235615923814417,
       "url": "https://freebiescanada.ca/canadian-wildlife-calendar/",
       "created": "2026-11-04T06:41:17.531Z",
-      "updated": "2026-12-26T22:55:22.266Z",
+      "updated": "2026-12-27T02:26:11.604Z",
       "sourceRegion": "Canada"
     },
     {
@@ -27485,7 +27485,7 @@
       "used": false,
       "viewed": "",
       "sourceType": "Analyse automatique",
-      "lastChecked": "2026-12-26T22:55:21.537Z",
+      "lastChecked": "2026-12-27T02:26:09.571Z",
       "source": "Canadian Free Stuff · Canada",
       "sources": [
         "Canadian Free Stuff · Canada"
@@ -27495,7 +27495,7 @@
       "id": 217622544240117,
       "url": "https://www.canadianfreestuff.com/butterly-canada/",
       "created": "2026-11-04T06:41:16.839Z",
-      "updated": "2026-12-26T22:55:21.537Z",
+      "updated": "2026-12-27T02:26:09.571Z",
       "sourceRegion": "Canada"
     },
     {
